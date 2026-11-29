@@ -312,14 +312,211 @@ Open the [Recommender Exercise](https://oberbics-recommender-exercise.hf.space/)
 - Mönnich, M., & Spiering, M. (2008). Adding value to the library catalog by implementing a recommendation system. *D-Lib Magazine*, 14(5/6). https://dlib.org/dlib/may08/monnich/05monnich.html
 - Aroyo, L., et al. (2007). Personalized museum experience: The Rijksmuseum use case. *Museums and the Web 2007*. https://museumsandtheweb.com/mw2007/papers/aroyo/aroyo.html
 
+## 3 AI as Epistemic Infrastructure: Agency, Substitution, and Historical Interpretation
 
-### 1.b TITLE
+*Ethical and Domain-Specific Literacy*
+
+*Learning objectives:*
+* Assess AI tools as epistemic infrastructure, and evaluate whether they support or substitute the historian's interpretive agency.
+
+AI tools now take part in every stage of historical research: they search and rank sources, transcribe and translate them, summarise, annotate and interpret them. When a chatbot answers a historical question with a fluent narrative and a list of sources, or a language model analyses a newspaper article in seconds, AI is not just a tool we use. It becomes part of the infrastructure through which historical knowledge is produced.
+
+Xuejing Chen and Kamal Solhaimi Fadzil (2026) argue that only subjects can know. A text, whether written by a human or by AI, does not hold knowledge in itself. Historical knowledge depends on an epistemically responsible subject: someone who has understood the sources, can be questioned, can defend claims and can revise judgments within a scholarly tradition. In this view, an AI-generated interpretation, however plausible or even true, is only an *interpretive candidate*. It becomes historical knowledge only when a historian checks it against the sources and takes responsibility for it.
+
+In this section, you will try out three ways of integrating AI into a historical workflow, all using the same topic: how Luxembourgish newspapers wrote about emigration to America in the 19th century. In each, AI plays a different epistemic role. It can serve as **infrastructure** that gives access to evidence, as a **measuring instrument** that helps interpret sources, or as a **dialogue partner** that challenges your own interpretation.
+
+### 3.a AI as infrastructure: asking an archive chatbot
+
+Many archives now offer chatbots that answer questions in natural language. They usually work with **retrieval-augmented generation (RAG)**: the system first retrieves a small number of documents that seem most relevant to the question, and a language model then writes an answer based only on those documents. The answer comes with sources, which makes it look well grounded. But you don't see how the documents were selected, or what was left out.
+
+**Task**
+
+Sign in at [chat.eluxemburgensia.lu](https://chat.eluxemburgensia.lu) and ask:
+
+*How did Luxembourgish newspapers write about Luxembourgers who emigrated to America?*
+
+Treat the answer as a secondary account whose method you can only partly see, and assess it in three respects:
+
+1. **Source fidelity.** Open two of the listed articles. Which claims in the answer can you trace to them, and which not? What did you have to check yourself before you could trust it?
+2. **Selection.** Compare the retrieved articles with a keyword search on eluxemburgensia (e.g. *Auswanderer*). What did the chatbot's sample miss? How much can this sample tell you about "the press"?
+3. **Synthesis.** Where does the answer generalise beyond what its sources support? Would you accept the same sentence in a historian's book?
+
+30 mins
+
+### 3.b AI as measuring instrument: frame analysis
+
+Read the following article from the *Diekircher Wochenblatt* of 1846 (English translation):
+
+> **Warning for Emigrants to America.**
+> The Consul General of the United States for Switzerland, H. Goundie, publishes from Basel, dated 27 January, the following news from the New-York Herald of 17 January 1846, important for those emigrating to America:
+> "The government of the State of New York has decided by law that in future every ship's captain, owner or agent who brings emigrants from Europe must provide, for these people, a guarantee against impoverishment for two years, so that none of them shall become a burden on the state during this time. This new measure was found necessary because our hospitals and poorhouses are mostly filling up with these foreign arrivals, whereas they are intended for citizens of our city and our state."
+> Mr. Goundie adds the warning that embarkation will consequently be more difficult, and that every emigrant should therefore have all papers and financial affairs in the best possible order, and carry documents proving on which ship he came to America.
+
+**Frame analysis** is a method for finding the passages in a text that shape how a topic is presented. A frame is the angle a text takes: what it puts forward, what it leaves out, and how it describes the people involved.
+
+| Frame | Emigration shown as… |
+|---|---|
+| **Threat** | a danger |
+| **Burden** | a cost to the state or public services |
+| **Rules** | a matter of laws and documents |
+| **Humanitarian** | a response to hardship |
+| **Opportunity** | a chance or a gain |
+
+![Worked example: the article annotated with the frames Threat, Burden and Rules](IMAGE-PATH/frame-analysis-worked-example.png)
+
+**Task**
+
+1. **Annotate it with AI.** Paste the following prompt (you need to add the article manually) into a chatbot:
+
+```
+You are assisting a historian with a frame analysis of a newspaper article from 1846 about emigration to America.
+
+<task>
+Find the passages that frame emigrants or emigration, and assign each to one of these frames:
+- Threat: emigration as a danger
+- Burden: emigration as a cost to the state or public services
+- Rules: emigration as a matter of laws and documents
+- Humanitarian: emigration as a response to hardship
+- Opportunity: emigration as a chance or a gain
+
+For each passage, give the exact quote, who speaks (the New York authorities, the US consul, or the newspaper) and a one-sentence justification. Do not infer anything that is not in the text. Mark any coding you are unsure about as uncertain.
+</task>
+
+<article>
+[paste the article]
+</article>
+
+<output_format>
+Return only valid XML, with no text before or after it. Use exactly this structure:
+
+<frame_analysis>
+  <frame name="Threat" present="yes|no">
+    <passage certainty="certain|uncertain">
+      <quote>exact words from the article</quote>
+      <speaker>New York authorities|US consul|newspaper</speaker>
+      <justification>one sentence</justification>
+      <uncertainty_note>only if certainty="uncertain": one sentence on why</uncertainty_note>
+    </passage>
+  </frame>
+  <frame name="Burden" present="yes|no">...</frame>
+  <frame name="Rules" present="yes|no">...</frame>
+  <frame name="Humanitarian" present="yes|no">...</frame>
+  <frame name="Opportunity" present="yes|no">...</frame>
+</frame_analysis>
+
+Rules for the XML:
+- Always include all five <frame> elements, in the order above.
+- If a frame does not occur, set present="no" and include a single <absence_note> with one sentence instead of any <passage> elements.
+- A frame may contain more than one <passage>.
+- Put each quotation inside <quote> exactly as it appears in the article, including punctuation. Escape the characters & < > as &amp; &lt; &gt;.
+- Use certainty="uncertain" for any coding you are unsure about, including cases where the speaker is unclear (for example, a newspaper reporting what the authorities decided), and explain in <uncertainty_note>.
+</output_format>
+```
+
+2. **Compare.** Check the results against the worked example (image ...). Are they similar? Where are the differences? 
 
 
-### 1.c TITLE
+25 mins
 
+### 3.c AI as dialogue partner: challenging your interpretation
+
+AI can also be used not to produce interpretations but as a dialogue partner that questions your own. Susanne Friese (2025) argues that in qualitative research, dialogue with an AI model can replace coding as the core of analysis. In her approach, the AI doesn't label the material. Instead, it answers questions, offers alternative readings and challenges assumptions, while the researcher guides the conversation and decides what counts as an insight. As she puts it, the model provokes and the human interprets.
+
+Carry out both dialogues below. Open a new chat for each, paste its full prompt, and fill in the article, your final annotation from 3.b (the passages, frames and speakers you decided on) and a two-sentence interpretation of the article. Continue each dialogue for at least three rounds: respond to the AI, ask follow-up questions, and push back where you disagree.
+
+**Dialogue 1: Interpreting together**
+
+```
+I am doing a frame analysis of a newspaper article from 1846 about emigration to America. Below are the article, my frame annotation and my two-sentence interpretation.
+
+Act as a colleague who is reading the article with me. Tell me what you notice that I may have overlooked, offer one or two alternative readings of the passages I coded, and ask me questions that help me develop my interpretation. Where we disagree, explain your reasoning, but leave the decision to me.
+
+Base every point on the article and quote the exact passage. Keep each reply under 150 words.
+
+Article:
+[paste]
+
+My annotation:
+[paste]
+
+My interpretation:
+[paste]
+```
+
+**Dialogue 2: Whose perspective is missing?**
+
+```
+I am doing a frame analysis of a newspaper article from 1846 about emigration to America. Below are the article, my frame annotation and my two-sentence interpretation.
+
+Help me think about the perspectives that are not represented in the article. The article speaks through the New York authorities, the US consul and the newspaper. Ask how the emigrants themselves, or others affected, might have read this article, and what the article leaves out about them. Show me how my annotation may reproduce the perspective of the authorities rather than question it.
+
+Base every point on the article and quote the exact passage. Clearly separate what is in the text from what is your own suggestion. Keep each reply under 150 words.
+
+Article:
+[paste]
+
+My annotation:
+[paste]
+
+My interpretation:
+[paste]
+```
+
+1. Which dialogue changed your interpretation more, and how?
+2. Which suggestions did you accept, and which did you reject? Why?
+3. Who led the conversation: you or the AI?
+4. Compare the dialogues with the annotation in 3.b. Which approach brought you closer to understanding the article?
+
+30 mins
+
+### 3.d Reflection: what role does AI play?
+
+You have used AI in three different ways:
+
+| Approach | Epistemic role of AI | What it contributes |
+|---|---|---|
+| RAG over a full archive, answering natural-language questions with sources (3.a) | **Epistemic infrastructure** | Evidence |
+| Annotation support, analysing how emigrants were framed (3.b) | **Measuring instrument** | Interpretation |
+| Dialogue that challenges your own interpretation (3.c) | **Dialogue partner** | Questions and alternative readings |
+
+Contextualise your hands-on experiments with the papers by Chen and Fadzil (2026) and Friese (2025), and discuss:
+
+1. How do the three approaches support historical understanding? In which of them does AI risk replacing your interpretive work rather than supporting it?
+2. Friese sees knowledge in AI-assisted analysis as *distributed*: it emerges from the interaction between researcher, data and model, even though the model doesn't understand in a human sense. Chen and Fadzil hold that only subjects can know. Which view better describes what happened in your dialogues in 3.c?
+3. Chen and Fadzil argue that even a true AI-generated claim is not knowledge, because no act of understanding produced it. Is this a plausible requirement? Compare it with reliabilist views, according to which a belief formed through a reliable process can count as knowledge whether or not anyone "understood" it.
+4. When you checked the chatbot's answer or the model's annotation against the sources and accepted it, where did the resulting knowledge come from: the AI output, the sources, or your judgment? If your verification did all the epistemic work, did the AI play any real role in producing knowledge?
+5. Chen and Fadzil make epistemic responsibility a condition of historical knowledge. Is responsibility a condition of *knowing*, or of being entitled to *publish* a claim? What would follow for their argument if the two came apart?
+
+<details>
+<summary>Need help? (click to expand)</summary>
+
+<p><strong>1. Support or substitution?</strong><br>
+All three approaches can support understanding, but in different ways and with different risks. The <strong>archive chatbot (3.a)</strong> speeds up access to evidence and can point to relevant articles. Its risk is the greatest, because it delivers a finished synthesis: the selection of sources, their weighting and the generalisation all happen inside the system. If you accept its answer, AI has effectively replaced source criticism, selection and interpretation.</p>
+
+<p>In the <strong>annotation (3.b)</strong>, AI works as a measuring instrument. It applies a method, frame analysis, to a source, before any understanding of the text has taken place. This can scale up the analysis of historical sources. The instrument works most reliably under two conditions. First, the model is <strong>fine-tuned for the task</strong>: trained on examples annotated by historians with the same codebook, so that it learns how the frames are applied to historical texts rather than relying on general patterns. Second, there is <strong>constant exchange between human and AI</strong>. The historian checks whether the model quotes correctly and assigns speakers correctly, adjusts the prompt and the frames, runs the annotation again, and compares the results. The model in turn makes the historian's categories and decisions explicit and open to testing. A general-purpose chatbot, as used in this exercise, meets neither condition fully. Without them, the result depends heavily on the wording of the prompt and the predefined frames, and a coding that looks systematic can be mistaken for an interpretation. The categories partly determine what the instrument can find, and a correct application of the method is not yet an understanding of the article.</p>
+
+<p>The <strong>dialogue (3.c)</strong> carries the lowest risk of substitution, because the AI doesn't deliver a result: it asks questions and offers alternatives that you have to accept or reject. The general rule is that the more finished the AI's output, the greater the risk of substitution. The more it questions, the more it supports.</p>
+
+<p><strong>2. Distributed knowledge or knowledge only in subjects?</strong><br>
+Both views can describe the dialogues, but they emphasise different things. From Friese's perspective, the dialogue produced something neither you nor the model would have produced alone. For example, the question of how emigrants might have read the article could have led to a new interpretation, which emerged from the interaction between you, the text and the model. From Chen and Fadzil's perspective, the AI only offered interpretive candidates. Knowledge arose only when you checked a suggestion against the article, accepted it and could defend it. The two views also overlap: even Friese insists that the researcher keeps interpretive authority ("the model provokes; the human interprets"). The real difference is whether the AI's contribution is part of the knowledge-making process (Friese) or only an occasion for it (Chen and Fadzil).</p>
+
+<p><strong>3. Is "understanding" a plausible requirement for knowledge?</strong><br>
+<em>For Chen and Fadzil:</em> historical knowledge isn't just a collection of true statements. It involves interpreting sources in context, weighing evidence and justifying claims within a scholarly tradition. A true sentence produced by statistical prediction has no reasons behind it that anyone could examine, and it may be right by chance or for the wrong reasons. <em>For reliabilism:</em> in everyday life we accept knowledge from reliable processes without understanding them, such as a thermometer, a calculator or an encyclopaedia. If an AI system reliably produced correct claims, it would be hard to deny that a belief based on it counts as knowledge. <em>But:</em> the experiments in 3.a and 3.b show that AI isn't reliable in this way. It generalises, misattributes speakers and leaves out context, and its reliability is hard to measure for interpretive questions, which often have no single correct answer. For historical interpretation, Chen and Fadzil's requirement therefore seems more plausible than for simple facts, such as a date.</p>
+
+<p><strong>4. Where did the knowledge come from?</strong><br>
+The most convincing answer is that the knowledge comes mainly from your judgment, based on the sources, while the AI played a real but limited role. The AI changed what you looked at and which questions you asked. It made passages or interpretations visible that you might have missed, so it was more than a mere trigger. But it did not provide the justification: the reason you can trust the claim is that you checked it against the article. This corresponds to the difference between the <em>context of discovery</em> (where an idea came from) and the <em>context of justification</em> (why it is valid). AI can contribute to discovery, but justification remains the historian's work. The fact that AI only helped to discover the idea doesn't make its role trivial. Many ideas in historical research come from colleagues, reviewers or chance finds, and we still credit those contributions.</p>
+
+<p><strong>5. Responsibility: a condition of knowing or of publishing?</strong><br>
+There are good arguments for separating the two. A person can know something without being able to defend it publicly. And a person can be entitled to publish a claim they don't fully know to be true, as long as they state its uncertainty. If responsibility is only a condition of <em>publishing</em>, Chen and Fadzil's argument becomes weaker but more precise. AI output could then contribute to knowledge, but it may only enter scholarship once a person takes responsibility for it, checks it and discloses how AI was used. This fits well with scholarly practice, including AI disclosure statements: what matters is not whether AI was involved, but whether someone can answer for the claim. If responsibility is a condition of <em>knowing</em>, the argument is stronger but harder to defend, because it then denies the status of knowledge to any claim nobody has taken responsibility for, even true and well-founded ones.</p>
+</details>
+
+30 mins
 
 ### Reading/viewing suggestions  
+
+- Chen, X., & Fadzil, K. S. (2026). Interpretation Without a Subject? The Epistemic Status of AI-Generated Historical Narrative and Hermeneutic Reflections. *Global Philosophy*, 36(21). https://link.springer.com/article/10.1007/s10516-026-09790-9
+- Friese, S. (2025). Conversational Analysis with AI – CA to the Power of AI: Rethinking Coding in Qualitative Analysis. [add publication details]
+- eluxemburgensia chatbot: https://chat.eluxemburgensia.lu 
 
 
 
