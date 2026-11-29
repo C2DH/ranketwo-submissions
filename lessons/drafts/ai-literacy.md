@@ -768,3 +768,227 @@ Communities and institutions are developing responses to these gaps and imbalanc
 - Olmo 3 technical report: arXiv:2512.13961
 - Whose Past Gets Encoded? app: https://oberbics-whose-past-gets-encoded.hf.space/
 - Prompting Techniques app: https://oberbics-prompting-and-parameters.hf.space/
+
+## 6 Synthetic History: Deepfakes, AI-Generated Images, and the Authenticity of the Past
+
+*Media Literacy*
+
+*Learning objectives:*
+* Critically evaluate AI-generated and synthetically altered historical imagery for authenticity and disclosure.
+
+Photographs, films and recordings have long been treated as some of the most direct evidence of the past. Generative AI changes this. **Deepfakes** are images, videos or audio recordings that have been created or altered with AI so that they look and sound real. Their roots go back to the 1990s, when researchers used computer-generated imagery to try to create realistic images of people. The technology advanced in the 2010s with large datasets, machine learning and more computing power. A turning point came in 2014, when Ian Goodfellow and his team introduced *Generative Adversarial Networks* (GANs). From 2017 onwards, open-source tools such as DeepFaceLab brought deepfakes out of research and into everyday use, for creative purposes but also for harmful ones, including non-consensual deepfake pornography.
+
+Today, deepfakes are part of everyday life. In 2024, the World Economic Forum named deepfakes and AI-driven disinformation among the top global risks. According to a McAfee report, 26 percent of people encountered a deepfake scam in 2024, and 9 percent fell victim to one. Voices can now be cloned from a few seconds of audio, entire body movements can be transferred to another person, images and videos can be generated from a text prompt, and real-time systems can generate faces and voices during live calls.
+
+For historians, deepfakes raise specific problems:
+
+| Problem | What it means |
+|---|---|
+| **Fabricating historical evidence** | AI can generate convincing videos or audio recordings of historical figures saying things they never said. Seeing or hearing something no longer counts as evidence. |
+| **Reconstructing the past** | AI can animate historical photographs, recreate voices or depict historical events. This can be useful for museums and education, but it blurs the boundary between documented history and imagination. |
+| **Manipulating collective memory** | Synthetic historical footage can circulate as authentic archival material and shape how the public sees events that no one alive has witnessed. |
+| **Authenticity and provenance** | Historians must now ask not only *Who created this source, when, and why?*, but also *Was it generated or altered with AI, and how can we establish where it comes from?* |
+
+**Examples**
+
+<div style="display:flex; gap:1rem; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:1rem;">
+
+  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
+    <a href="https://gizmodo.com/never-forget-ai-slop-is-polluting-9-11-history-on-the-internet-as-we-speak-2000810667" target="_blank">
+      <img src="IMAGE-PATH/red-bandana.jpg" alt="AI-generated image of the Man in the Red Bandana" style="width:100%;">
+    </a>
+    <p><strong>1 · "The Man in the Red Bandana" (9/11)</strong><br>
+    Welles Crowther, known as "the Man in the Red Bandana", saved several people during the attacks on the World Trade Center on 11 September 2001 and died there himself. When Donald Trump honoured him with the Presidential Medal of Freedom, the news spread on social media, and with it an AI-generated image claiming to show Crowther during the rescue. No such photograph exists.<br>
+    <a href="https://bsky.app/profile/did:plc:h7qtoo7nxqxarrsijohjhbw4/post/3muzdfmpfcw2s" target="_blank">See the post →</a> · 
+    <a href="https://gizmodo.com/never-forget-ai-slop-is-polluting-9-11-history-on-the-internet-as-we-speak-2000810667" target="_blank">Read the article →</a></p>
+  </div>
+
+  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
+    <a href="https://www.aap.com.au/factcheck/australian-holocaust-survivors-turned-into-ai-clickbait/" target="_blank">
+      <img src="IMAGE-PATH/auschwitz-children.jpg" alt="AI-generated images of children presented as Holocaust victims" style="width:100%;">
+    </a>
+    <p><strong>2 · "Auschwitz Children"</strong><br>
+    AI-generated portraits of children presented as Holocaust victims, shared by Facebook pages. Most of the accounts were run from Pakistan, according to Meta's page transparency details.<br>
+    <a href="https://www.aap.com.au/factcheck/australian-holocaust-survivors-turned-into-ai-clickbait/" target="_blank">Read the fact check →</a></p>
+  </div>
+
+  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
+    <a href="https://www.youtube.com/shorts/PtBoZhqmrfA" target="_blank">
+      <img src="IMAGE-PATH/russia-ukraine-deepfake.jpg" alt="Deepfake videos in the Russia–Ukraine war" style="width:100%;">
+    </a>
+    <p><strong>3 · Deepfakes in the Russia–Ukraine war</strong><br>
+    Since the start of the war, deepfakes have been used as propaganda: videos of Putin and Zelensky appearing to declare the war over, and fake clips claiming to show Ukrainian soldiers surrendering in the east. Investigations attribute these deepfakes to pro-Russian actors, Kremlin-aligned propaganda networks and hacking operations that altered legitimate broadcast streams.<br>
+    <a href="https://www.youtube.com/shorts/PtBoZhqmrfA" target="_blank">▶ Watch the video</a></p>
+  </div>
+
+  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
+    <a href="https://www.youtube.com/watch?v=aFSmKlHt0Sc" target="_blank">
+      <img src="IMAGE-PATH/bacon-german-pows.jpg" alt="AI-generated video thumbnail about German POWs in Texas" style="width:100%;">
+    </a>
+    <p><strong>4 · "Cooked Bacon for German POWs" (WWII)</strong><br>
+    An AI-generated "history" video about German prisoners of war on a Texas ranch: one of many emotional, invented WWII stories on YouTube.<br>
+    <a href="https://www.youtube.com/watch?v=aFSmKlHt0Sc" target="_blank">▶ Watch the video</a></p>
+  </div>
+
+  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
+    <a href="https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/fred-mayer-us-spion-ki-kurzfilm-100.html" target="_blank">
+      <img src="IMAGE-PATH/spy-ww2-swr.jpg" alt="SWR report on reconstructing a WWII spy operation with AI images" style="width:100%;">
+    </a>
+    <p><strong>5 · "Spy during WWII"</strong><br>
+    The SWR used AI-generated images to reconstruct a daring operation by the US agent Fred Mayer, of which almost no photos exist: an example of AI used openly to reconstruct the past.<br>
+    <a href="https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/fred-mayer-us-spion-ki-kurzfilm-100.html" target="_blank">▶ Watch the video</a></p>
+  </div>
+
+  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
+    <a href="https://blog.myheritage.com/2021/02/new-animate-the-faces-in-your-family-photos/" target="_blank">
+      <img src="IMAGE-PATH/myheritage-deep-nostalgia.jpg" alt="MyHeritage Deep Nostalgia" style="width:100%;">
+    </a>
+    <p><strong>6 · MyHeritage Deep Nostalgia</strong><br>
+    A tool that uses deep learning to animate the faces in old family photos, making them move, blink and smile.<br>
+    <a href="https://blog.myheritage.com/2021/02/new-animate-the-faces-in-your-family-photos/" target="_blank">See how it works →</a></p>
+  </div>
+
+</div>
+
+<p><em>Scroll sideways to see all six examples.</em></p>
+
+In this section, you will learn how to detect synthetic images, test your skills on real and AI-generated historical images, examine how fact-checkers expose fakes, and discuss how memorial sites and platforms should respond.
+
+### 6.a How to detect a deepfake
+
+There is no single test that reliably detects AI-generated images. Instead, combine several steps:
+
+**The six-step detection workflow**
+
+1. **Inspect the face.** Zoom in on the eyes, ears, teeth and hairline. Look for asymmetric earrings, fused teeth, melted glasses, and hair that smears into the background.
+2. **Check lighting and shadows.** A real photo has one consistent light source. If the shadow of the nose falls to the left but the shadow of the neck to the right, you are probably looking at a composite.
+3. **Read the metadata.** Load the file into an [EXIF viewer](TOOL-LINK-EXIF). Real camera photos carry rich metadata; most deepfakes don't.
+4. **Run an AI detector.** An [AI image detector](TOOL-LINK-DETECTOR) gives a probability score, and sometimes shows which regions look generated.
+5. **Reverse search the image.** A [reverse image search](TOOL-LINK-REVERSE) can find the original photo, or show where and when the image first appeared.
+6. **Cross-check with a tamper heatmap.** A [tamper heatmap](TOOL-LINK-HEATMAP) uses compression analysis to highlight pasted faces or edited regions.
+
+**Visual clues that still work**
+
+- **Hands and fingers:** extra fingers and warped knuckles still appear in many generated images.
+- **Teeth and gums:** fused teeth, missing gum lines or unnatural symmetry.
+- **Ears and jewellery:** mismatched earrings, melted cartilage and floating piercings.
+- **Text in the background:** signs, licence plates and tattoos often turn into gibberish.
+- **Skin texture:** overly smooth skin combined with razor-sharp eyelashes is a classic sign of AI.
+
+**Screenshots and social media downloads.** Instagram, TikTok and X strip almost all metadata when images are uploaded, so the EXIF check is of little use for images found in feeds. Rely more on reverse image search and the tamper heatmap, which also work on re-compressed downloads.
+
+### 6.b Real or synthetic?
+
+Look at the following images. Some are authentic historical photographs, others were generated by AI. Several show the same person or event twice. The captions are the ones under which the images circulate online.
+
+<div style="display:flex; gap:1rem; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:1rem;">
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/A_British_merchant_being_carried_by_a_Sikkimese_lady.jpg" alt="Image 1" style="width:100%;"><p><strong>1</strong> · A British merchant being carried by a Sikkimese lady</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Amy_Johnson_1930.jpg" alt="Image 2" style="width:100%;"><p><strong>2</strong> · Amy Johnson, 1930</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Anne_Frank.jpg" alt="Image 3" style="width:100%;"><p><strong>3</strong> · Anne Frank</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Anne_Frank_2.jpg" alt="Image 4" style="width:100%;"><p><strong>4</strong> · Anne Frank</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Bengali_woman_carrying_a_British_merchant_1903.png" alt="Image 5" style="width:100%;"><p><strong>5</strong> · Bengali woman carrying a British merchant, 1903</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/British_pioneer_aviator_Amy_Johnson_1903-1941.jpg" alt="Image 6" style="width:100%;"><p><strong>6</strong> · British pioneer aviator Amy Johnson (1903–1941)</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Henry_Ford_in_his_quadricycle.jpg" alt="Image 7" style="width:100%;"><p><strong>7</strong> · Henry Ford in his quadricycle</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Henry_Ford_sitting_at_the_tiller_of_his_quadricycle_in_1904.jpg" alt="Image 8" style="width:100%;"><p><strong>8</strong> · Henry Ford sitting at the tiller of his quadricycle, 1904</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Holocaust_Survivors_1.png" alt="Image 9" style="width:100%;"><p><strong>9</strong> · Holocaust survivors</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Holocaust_Survivors_2.jpg" alt="Image 10" style="width:100%;"><p><strong>10</strong> · Holocaust survivors</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Hurricane_Helene.jpg" alt="Image 11" style="width:100%;"><p><strong>11</strong> · Hurricane Helene</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Hurricane_Helene_2.png" alt="Image 12" style="width:100%;"><p><strong>12</strong> · Hurricane Helene</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Louis_and_Temple_Abernathy_in_the_early_1900s.jpg" alt="Image 13" style="width:100%;"><p><strong>13</strong> · Louis and Temple Abernathy in the early 1900s</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Orville_and_Wilbur_Wright_outside_their_home_in_Ohio_1910.jpg" alt="Image 14" style="width:100%;"><p><strong>14</strong> · Orville and Wilbur Wright outside their home in Ohio, 1910</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Phar_Lap.jpg" alt="Image 15" style="width:100%;"><p><strong>15</strong> · Phar Lap</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/rude_boys_in_Notting_Hill_1974.png" alt="Image 16" style="width:100%;"><p><strong>16</strong> · Rude boys in Notting Hill, 1974</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Rude_Boys1969.jpg" alt="Image 17" style="width:100%;"><p><strong>17</strong> · Rude boys, 1969</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/The_construction_of_the_iconic_Verrazano_Bridge.jpg" alt="Image 18" style="width:100%;"><p><strong>18</strong> · The construction of the iconic Verrazano Bridge</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Women_fight_for_peace.jpg" alt="Image 19" style="width:100%;"><p><strong>19</strong> · Women fight for peace</p></div>
+  <div style="flex:0 0 70%; scroll-snap-align:start; text-align:center;"><img src="IMAGE-PATH/Wright_brothers.jpg" alt="Image 20" style="width:100%;"><p><strong>20</strong> · Wright brothers</p></div>
+</div>
+
+<p><em>Scroll sideways to see all 20 images.</em></p>
+
+**Task**
+
+1. For each image, decide at first glance: real or synthetic? Write down how confident you are.
+2. Now choose four images, including at least two you were unsure about, and apply the six-step workflow from 6.a. Which steps helped, and which didn't?
+3. For each image you now think is synthetic, note the clues that gave it away.
+4. Did the workflow change any of your first decisions? Which clues were most reliable, and which could you not rely on at all?
+
+<details>
+<summary>Need help? Solutions (click to expand)</summary>
+
+<table>
+<tr><th>Image</th><th>Real or synthetic</th><th>What to look for</th></tr>
+<tr><td><strong>2 · Amy Johnson, 1930</strong></td><td>Synthetic</td><td><strong>Shadows:</strong> her shadow and the wing's fall to the right and back, but the shadow of the left wheel and the block in front of it falls to the left, so there seem to be two light sources. <strong>Lettering:</strong> the registration on the fuselage and under the wing is gibberish. <strong>Plane:</strong> the struts and bracing wires lead nowhere or end in mid-air; the two wheels are different sizes; there is a strange rectangular hole in the engine cowling; her hand merges with the propeller. <strong>Face:</strong> smooth and "plastic", far too sharp for a 1930 photo.</td></tr>
+<tr><td><strong>3 · Anne Frank</strong></td><td>Synthetic</td><td><strong>Clothing:</strong> the dress has vertical stripes on the body but a check pattern on the sleeves. <strong>Writing:</strong> the page is covered in illegible scribbles, and the book spines on the right have unreadable pseudo-text. <strong>Objects:</strong> the pens, brushes and pots on the left melt into each other; the picture frame hangs from a wire that isn't attached to anything. <strong>Person:</strong> she looks like a young woman, not a 13–15-year-old girl, and the lighting is like a modern studio portrait.</td></tr>
+<tr><td><strong>5 · Bengali woman carrying a British merchant, 1903</strong></td><td>Synthetic</td><td><strong>Anatomy:</strong> the man sits in a chair on her back, yet one of his feet hangs in front of her on the left and the other on the right, which is physically impossible. <strong>Hands:</strong> her hands and arms disappear into the ropes. <strong>Ropes:</strong> they loop and end without being tied to anything. <strong>Colour:</strong> even and glossy, unlike historical colour processes. <strong>Caption:</strong> compare image 1: the woman has changed from Sikkimese to Bengali.</td></tr>
+<tr><td><strong>7 · Henry Ford in his quadricycle</strong></td><td>Synthetic</td><td><strong>Technology:</strong> a steering wheel, although the quadricycle was steered with a tiller (compare image 8); a chain hangs from the steering column and leads nowhere. <strong>Wheels:</strong> different sizes and spoke counts; the front wheels don't sit on a common axle. <strong>Lettering:</strong> "FORD" written on the seat. <strong>Background:</strong> the workshop tools melt into shapeless forms. <strong>Face:</strong> smiling and smooth, which doesn't match photos of Ford.</td></tr>
+<tr><td><strong>9 · Holocaust survivors</strong></td><td>Synthetic</td><td><strong>Badges:</strong> the triangles and number patches show illegible pseudo-letters ("RM") instead of numbers. <strong>History:</strong> men and women sit together in the same space, although camps separated them; the clean, matching striped uniforms look like costumes. <strong>Fence:</strong> the posts and barbed wire don't connect consistently. <strong>Style:</strong> cinematic colour grading and lighting, like a film still; the faces are posed and theatrically emotional.</td></tr>
+<tr><td><strong>11 · Hurricane Helene</strong></td><td>Synthetic</td><td><strong>Dog:</strong> its body is cut off behind the man's shoulder, and its tail reappears separately on the roof to the right. <strong>Reflection:</strong> the water shows a brown shape but no reflection of the man or the dog. <strong>Setting:</strong> the man stands chest-deep in water right next to the roof, yet his shirt looks dry on top and his cap sits perfectly. <strong>Composition:</strong> an overly dramatic heroic pose with a perfectly blurred background.</td></tr>
+<tr><td><strong>12 · Hurricane Helene</strong></td><td>Synthetic</td><td><strong>Hands:</strong> the fingers under the puppy merge into each other. <strong>Water:</strong> the girl is soaking wet, but the puppy's fur is only damp and fluffy. <strong>Life jacket:</strong> the strap and buckle don't attach to anything. <strong>Emotion:</strong> an exaggerated crying face, typical of viral AI images. This image was widely debunked in 2024.</td></tr>
+<tr><td><strong>13 · Louis and Temple Abernathy in the early 1900s</strong></td><td>Synthetic</td><td><strong>Hats:</strong> the brims dissolve into fringed, fur-like edges. <strong>Motorcycle:</strong> there are two seats that don't fit together, the engine parts melt into each other, and the frame tubes lead nowhere; the right hand rests on a seat floating in the air. <strong>Faces:</strong> modern, smooth and identical-looking. <strong>Screenshot:</strong> the zoom icons at the top right show it was taken from a website, so there is no original source.</td></tr>
+<tr><td><strong>15 · Phar Lap</strong></td><td>Synthetic</td><td><strong>Anachronisms:</strong> a Nike logo on the shorts, modern trainers and sports socks, a modern dressage saddle pad and horse boots, all impossible in the 1930s. <strong>Tack:</strong> the reins run from the bit to nowhere; the boy isn't holding them. <strong>Setting:</strong> a dressage arena, but Phar Lap was a racehorse; the proportions between the child and the horse don't fit.</td></tr>
+<tr><td><strong>17 · Rude boys, 1969</strong></td><td>Synthetic</td><td><strong>Posters:</strong> the text on the wall is illegible pseudo-writing. <strong>Clothing:</strong> hat brims and collars merge into the background; the tie and pocket square look painted on. <strong>Faces:</strong> symmetrical, smooth and identically lit. <strong>Background:</strong> the crowd is a blur of interchangeable figures.</td></tr>
+<tr><td><strong>20 · Wright brothers</strong></td><td>Synthetic</td><td><strong>Plane:</strong> <strong>there is no propeller</strong>; instead, a cowling with fins and a car headlight in the middle. The Wright aircraft had pusher propellers behind the wings. The struts end in mid-air; the wheels are different sizes. <strong>People:</strong> the two men look almost identical and don't resemble Wilbur and Orville (compare image 14). <strong>Background:</strong> a blurred, featureless crowd.</td></tr>
+<tr><td>1 · A British merchant being carried by a Sikkimese lady</td><td>Real</td><td>Natural grain and wear; consistent details; plausible clothing and setting.</td></tr>
+<tr><td>4 · Anne Frank</td><td>Real</td><td>The well-known smiling portrait.</td></tr>
+<tr><td>6 · British pioneer aviator Amy Johnson (1903–1941)</td><td>Real</td><td>A known studio portrait with goggles; natural grain and lighting.</td></tr>
+<tr><td>8 · Henry Ford sitting at the tiller of his quadricycle, 1904</td><td>Real</td><td>Matches the actual quadricycle, which was steered with a tiller.</td></tr>
+<tr><td>10 · Holocaust survivors</td><td>Real</td><td>Handwritten caption "Waiting – Dachau, 1945" on the print; natural, unposed faces; consistent damage and grain.</td></tr>
+<tr><td>14 · Orville and Wilbur Wright outside their home in Ohio, 1910</td><td>Real</td><td>A known photograph; the men match other photos of the brothers.</td></tr>
+<tr><td>16 · Rude boys in Notting Hill, 1974</td><td>Real</td><td>Candid scene; natural grain; readable "Dodge Records" sign.</td></tr>
+<tr><td>18 · The construction of the iconic Verrazano Bridge</td><td>Real</td><td>Natural grain; consistent details; coherent technical structure.</td></tr>
+<tr><td>19 · Women fight for peace</td><td>Real</td><td>Readable, historically plausible banners; consistent crowd; natural grain.</td></tr>
+</table>
+
+</details>
+
+40 mins
+
+### 6.c How fact-checkers expose fakes
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/N-wl6u_ic44" title="Fact check: Can fake Auschwitz images distort Holocaust history? | DW News" frameborder="0" allowfullscreen></iframe>
+
+*Video: [Fact check: Can fake Auschwitz images distort Holocaust history? (DW News)](https://www.youtube.com/watch?v=N-wl6u_ic44)*
+
+**Task**
+
+1. Note two fake images that the video examines, and the clues used to expose each one.
+2. Compare these clues with the six-step workflow in 6.a. Which steps did the fact-checkers use?
+
+20 mins
+
+### 6.d The memorials' response
+
+In January 2026, German memorial sites, archives and museums, including the Dachau Concentration Camp Memorial Site, published an open letter calling on social media platforms to act consistently against AI-generated Holocaust distortions.
+
+**Task**
+
+Read the [open letter](https://www.kz-gedenkstaette-dachau.de/en/current-news/offener-brief-konsequentes-vorgehen-gegen-ki-generierte-holocaust-verfaelschungen-auf-social-media-plattformen/).
+
+1. In 3–4 sentences, explain why the memorials say that synthetic images make people doubt authentic historical photographs.
+2. The letter makes five demands of platforms. Pick the one you think would work best and the one that would be hardest to enforce. Justify both choices.
+
+<details>
+<summary>Need help? Solutions (click to expand)</summary>
+
+<p><strong>1. Why synthetic images undermine trust in authentic photos.</strong> According to the letter, AI-generated content changes how users see history: the more fabricated images circulate, the more people doubt even authentic historical documents. Each fake also devalues the work of memorial sites, archives and research institutions and weakens their credibility. The letter names three drivers: content farms that use Holocaust imagery for clicks and advertising revenue; content that deliberately distorts history, for example by shifting perpetrator and victim roles; and platform algorithms that favour emotional content regardless of whether it is true.</p>
+
+<p><strong>2. The five demands</strong> (paraphrased):</p>
+<ol>
+<li>Platforms should act proactively against AI content that distorts history, not only when users report it.</li>
+<li>History-distorting content should be reportable as misinformation through the platforms' own reporting systems.</li>
+<li>Accounts that spread such content should be excluded from all monetisation programmes.</li>
+<li>All AI-generated content should be labelled without exception, and removed if the labelling requirement is violated.</li>
+<li>Platforms should work with memorial sites, archives and experts to improve detection of Holocaust-related misinformation.</li>
+</ol>
+</details>
+
+25 mins
+
+
+### Reading/viewing suggestions  
+
+- DW News (2025). Fact check: Can fake Auschwitz images distort Holocaust history? https://www.youtube.com/watch?v=N-wl6u_ic44
+- KZ-Gedenkstätte Dachau et al. (2026). Open letter: Consistent Action Against AI-generated Holocaust Distortions on Social Media Platforms. https://www.kz-gedenkstaette-dachau.de/en/current-news/offener-brief-konsequentes-vorgehen-gegen-ki-generierte-holocaust-verfaelschungen-auf-social-media-plattformen/
+- Gizmodo. Never Forget: AI Slop Is Polluting 9/11 History on the Internet as We Speak. https://gizmodo.com/never-forget-ai-slop-is-polluting-9-11-history-on-the-internet-as-we-speak-2000810667
+- AAP FactCheck. Australian Holocaust survivors turned into AI clickbait. https://www.aap.com.au/factcheck/australian-holocaust-survivors-turned-into-ai-clickbait/
