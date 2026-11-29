@@ -654,41 +654,117 @@ In the **Techniques** tab, run the presets for *Zero-shot*, *Few-shot*, *Chain-o
 - Prompting Techniques app: https://oberbics-prompting-and-parameters.hf.space/
 - DAIR.AI Prompt Engineering Guide: https://github.com/dair-ai/Prompt-Engineering-Guide
 
-## 2 TITLE
+## 5 Whose Past Gets Encoded? Training Data, Bias, and Institutional Responses
+
+*Data and Ethical Literacy*
 
 *Learning objectives:*
-* [MAIN-LEARNING-OBJECTIVE-HERE]
+* Inspect a real LLM training corpus, assess how training data shapes the representation of the past, and identify institutional and ethical responses.
 
-2-3 paragraphs on the topic of section 2
+Large language models are often treated as if they knew "everything". In fact, they are **selective archives**. Of roughly 7,000 languages in the world, only a small fraction are well represented in model training data. The training corpora of the major models have been overwhelmingly English. Even where a language is officially "supported", quality drops: models make more errors, know less about the culture, and frame non-Western events from a Western perspective. Research comparing model answers with survey data from around the world has shown that models answer most like people in Western countries, and less and less like people the further their culture is from the United States (Atari et al. 2023). The development of the models themselves is also concentrated in a few places, above all the United States and China.
 
-### 2.a TITLE
+For historians, this raises a basic question: whose past gets encoded? What a model "knows" about history depends on what was written down, digitised, collected and selected for training, and on who made those decisions. In their position paper on digital humanities and AI in African studies, Madore et al. (2026) ask the questions every historian should ask of these systems: *for whom* are they built, and *for what purpose*?
 
+In this section, you will look at how training data creates different kinds of vulnerability, explore the actual training data of an open language model, and examine how institutions and communities respond.
 
+### 5.a Three kinds of vulnerability
 
-### 2.b TITLE
+The gaps in training data affect some regions and communities much more than others. For countries and communities with few digital resources, they create three kinds of vulnerability.
 
+**Epistemic vulnerability: training data as an original bias.** What has not been catalogued does not exist for AI. But AI doesn't simply leave a gap: it *naturalises* the absence, turning a historical documentation deficit into seemingly "objective" data.
 
-### 2.c TITLE
+| Dimension | Example |
+|---|---|
+| **Linguistic** | Tunisian and Tamazight are virtually absent; Arabic is under 1% of the Common Crawl corpus behind GPT-3. |
+| **Geographic** | Europeana indexes more than 50 million European objects. An AI trained on it knows Belgian heritage far better than Tunisian heritage. |
+| **Ontological** | Metadata standards such as Dublin Core and CIDOC-CRM were built for material, stable objects. What they cannot represent disappears. |
 
+**Material vulnerability: infrastructure as a barrier to access.** Heritage AI presupposes bandwidth, equipment, servers, maintenance and trained staff: prerequisites that only become visible when they fail (Star 1999). This creates a paradox of technological dependency:
+
+| Dimension | Example |
+|---|---|
+| **Economic** | Recurring subscription, computing and storage costs that chronically underfunded institutions cannot sustain. |
+| **Technical** | Maintenance, updates and adaptation need specialist skills that are rarely available locally. |
+| **Epistemic** | Handing classification over to an external model gives up cognitive sovereignty: categories are imposed, not produced. |
+
+**Ontological vulnerability: datafication as erasure.** Turning culture into data is a translation, and therefore a transformation: every category values one point of view and silences another (Bowker & Star 1999).
+
+| Form of heritage | What is lost |
+|---|---|
+| **Oral traditions** | Transcription erases performance, the context of the utterance and the bond between speaker and audience. |
+| **Performing arts** | Video freezes living forms; classification crushes their essential variability. |
+| **Nature knowledge** | It is situated and relational; it cannot be "extracted" without losing its meaning. |
+| **Rituals** | Some are intentionally not documentable; datafication structurally violates their limits. |
+
+**Task**
+
+Open the [Prompting Techniques app](https://oberbics-prompting-and-parameters.hf.space/) from section 4 and go to the **Compare A vs B** tab. Put Llama in column A and Qwen in column B, and set both to the same settings (temperature 0, top-k 1), so that the differences come from the language, not from chance.
+
+1. Write a simple prompt in **English**, for example *Write three sentences about your favourite food.* Run it.
+2. Now write the same prompt in a **low-resource language**: a language with few digital texts, such as Luxembourgish, Tamazight, Nigerian Pidgin, Faroese or Quechua. Ideally choose a language you or someone you know speaks. Translate the prompt yourself or ask a speaker; don't use the models for this.
+3. Ask both models to translate the sentence *The village celebrated the harvest with music and dancing.* into the same language.
+4. Compare the results. If you don't speak the language, ask someone who does to judge.
+   - Does each model answer in the language you used, or does it switch to another language?
+   - Is the text grammatically correct and natural, or does it mix languages or invent words?
+   - Do the two models differ more in the low-resource language than in English?
+5. Which of the three vulnerabilities best explains what you observed?
+
+25 mins
+
+### 5.b Exploring the training data of an open model
+
+Most companies don't disclose what their models were trained on. One exception is Ai2's **Olmo 3**, whose training data, **Dolma 3**, is fully public. This makes it possible to follow, step by step, how the open web becomes training material, and what gets lost on the way.
+
+![A Dolma document record with its metadata fields](IMAGE-PATH/dolma-document-record.png)
+
+**Task**
+
+Open the [Whose Past Gets Encoded? app](https://oberbics-whose-past-gets-encoded.hf.space/). It compares two datasets: the full **pool** of candidate documents, including those that were discarded, and the **training mix** that Olmo 3 32B was actually trained on.
+
+1. **What's in the full dataset (tab 1).** Look at the sources in the pool and at a few random documents. Which metadata does each document have? Which information that historians would need is missing?
+2. **What made it into training (tab 2).** Which sources were repeated, and which were cut? What happened to non-English web text? How were topics and quality used to decide what the model would learn from?
+3. **How the quality classifier works (tab 3).** Score the example texts, including the *Nigerian Pidgin* example and the *archival transcription from 1784*. Then score a short text of your own, for example a sentence from a historical source or the text you wrote in a low-resource language in 5.a. What does "quality" mean for this classifier, and what doesn't it measure?
+4. **Explore all the data (tab 4).** Search for a word or place connected to a topic that interests you, for example *Africa* or *Luxembourg*. How much do you find in the pool, and how much in the training mix? What kinds of texts are they?
+
+Now reflect on the following:
+
+- At which steps were decisions made that affect which pasts the model learns about? Who made them, and on what basis?
+- What would a historian need to know about a document to use it as a source? How much of that is in the training data?
+
+35 mins
+
+### 5.c Institutional responses
+
+Communities and institutions are developing responses to these gaps and imbalances.
+
+**Community-built datasets.** Initiatives such as the **Mozilla Data Collective** support datasets that are built by and for communities, so that communities, and not only large companies, decide how their languages and knowledge are collected and used.
+
+**Data governance principles.** The **FAIR principles** (Findable, Accessible, Interoperable, Reusable) aim to make research data easier to share and reuse. The **CARE Principles for Indigenous Data Governance** complement them with a focus on people and purpose:
+
+| Principle | Meaning |
+|---|---|
+| **Collective benefit** | Data ecosystems should be designed and work in ways that enable Indigenous Peoples to benefit from the data. |
+| **Authority to control** | Indigenous Peoples' rights and interests in Indigenous data must be recognised, and their authority to control such data respected. |
+| **Responsibility** | Those working with Indigenous data have a responsibility to share how the data are used to support Indigenous Peoples' self-determination and collective benefit. |
+| **Ethics** | Indigenous Peoples' rights and wellbeing should be the primary concern at all stages of the data life cycle. |
+
+![Be FAIR and CARE](IMAGE-PATH/fair-and-care.png)
+
+**Task**
+
+1. Imagine a Luxembourgish archive wants to make its collection of emigrant letters available for training AI models. Apply the four CARE principles: whose interests are affected, who should decide, and what would the archive need to do?
+2. Read Madore et al. (2026). Which responses do the authors propose for African studies? Which of them could be applied to other underrepresented histories?
+3. Are community-built datasets and governance principles enough to change whose past gets encoded? What else would be needed?
+
+25 mins
 
 ### Reading/viewing suggestions  
 
-
-## 3 TITLE
-
-*Learning objectives:*
-* [MAIN-LEARNING-OBJECTIVE-HERE]
-
-2-3 paragraphs on the topic of section 3
-
-### 3.a TITLE
-
-
-
-### 3.b TITLE
-
-
-### 3.c TITLE
-
-
-### Reading/viewing suggestions  
+- Madore, F., Hiribarren, V., et al. (2026). For Whom and For What Purpose? A Position Paper on Digital Humanities and AI in African Studies. *ZMO Programmatic Texts*, 16.
+- Atari, M., Xue, M. J., Park, P. S., Blasi, D. E., & Henrich, J. (2023). Which Humans? *PsyArXiv*. https://doi.org/10.31234/osf.io/5b26t
+- Menotti, G. (2025). The model is the museum: generative AI and the expropriation of cultural heritage. *AI & Society*, 40, 5593–5597. https://doi.org/10.1007/s00146-025-02290-1
+- Bowker, G. C., & Star, S. L. (1999). *Sorting Things Out: Classification and Its Consequences*. MIT Press.
+- Star, S. L. (1999). The ethnography of infrastructure. *American Behavioral Scientist*, 43(3), 377–391.
+- Olmo 3 technical report: arXiv:2512.13961
+- Whose Past Gets Encoded? app: https://oberbics-whose-past-gets-encoded.hf.space/
+- Prompting Techniques app: https://oberbics-prompting-and-parameters.hf.space/
