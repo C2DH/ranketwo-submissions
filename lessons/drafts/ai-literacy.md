@@ -523,6 +523,136 @@ There are good arguments for separating the two. A person can know something wit
 - eluxemburgensia chatbot: https://chat.eluxemburgensia.lu 
 
 
+## 4 Inside the Black Box: How LLMs Generate Text
+
+*Computational and Linguistic Literacy*
+
+*Learning objectives:*
+* Explain how large language models generate text, and how prompts and parameters shape their output.
+
+Large language models (LLMs) are often described as black boxes. James Dobson (2023) names two reasons for this. The first is **complexity**: their architectures have many layers, attention heads and billions of parameters, and even the people who build them find them hard to interpret. The second is **lack of access**: researchers often can't examine the models at all, because running them requires specialised hardware, or because companies treat them as trade secrets.
+
+Yet the basic principle of how an LLM produces text is surprisingly simple. The model doesn't look up facts or understand a question the way a person does. It breaks text into small units called **tokens**, turns them into numbers, and then calculates, step by step, which token is most likely to come next. A whole answer is the result of thousands of such predictions in a row. How these predictions are made depends on the data the model was trained on, the prompt it receives, and the parameters that control how it chooses among the possible next tokens.
+
+Historians can't open the black box completely, but they can learn to read it, as they read any other source whose origins are only partly visible. There are several ways to do this: looking at the training data, asking the model questions and changing its parameters, examining its internals, trying to break it, and recording what happens while it runs. In this section, you will focus on two of them: looking at the model's internals, and changing its parameters and prompts.
+
+### 4.a How an LLM writes: one token at a time
+
+Take the sentence: *The color of the planet fourth from the sun is…*
+
+To complete it, the model goes through several steps:
+
+1. **Tokenisation:** the sentence is split into tokens: whole words, parts of words or punctuation marks. In English, one token is about four characters on average.
+2. **Embeddings:** each token is turned into an embedding, a long list of numbers that represents its meaning in relation to other tokens.
+3. **Attention:** the model's layers use so-called attention heads to work out which tokens matter for each other. Here, "planet", "fourth" and "sun" together point to Mars.
+4. **Prediction:** the model calculates a probability for every possible next token. "red" gets a very high probability, other words much lower ones.
+5. **Selection:** one token is chosen, added to the text, and the process starts again for the next token.
+
+The model never checks whether "red" is true. It only knows that this word very often follows such sentences in its training data. Most of the time, this produces a correct answer, but not always.
+
+**Task**
+
+1. Complete the sentence *In 1839, Luxembourg lost…* yourself. Then write down four other ways the sentence could continue, and estimate how likely each would be.
+2. What would a model need to have "seen" in its training data to complete this sentence correctly?
+3. What does it mean for historians that a model produces the most *likely* continuation rather than the most *accurate* one?
+
+15 mins
+
+### 4.b Looking inside the model
+
+Another way to read a black box is to look at what happens inside the model while it produces text. Interpretability researchers develop tools for this. One of them is the **Jacobian Lens** (J-lens), introduced by Gurnee et al. (2026). It shows, for each token, which concepts the model "holds in mind", meaning the words it could say at that point, even if it doesn't say them. The researchers call this internal space the model's *workspace*, or **J-space**.
+
+The J-lens doesn't open the black box completely. It only shows the part of the model's internal state that can be expressed as words, and it is itself an interpretation, a lens fitted to each model. But it lets us see what a model is "thinking of" before it writes the next word.
+
+This kind of analysis is only possible with **open-weight models** such as DeepSeek, Qwen or Gemma, whose internal values researchers can access. The internals of closed models such as GPT or Gemini can only be examined by the companies that make them.
+
+![The Jacobian Lens with the example "The color of the planet fourth from the sun is…"](IMAGE-PATH/jacobian-lens-example.png)
+
+**Task**
+
+Open the [Jacobian Lens on Neuronpedia](https://www.neuronpedia.org/deepseek-v4-flash/jlens) and make sure the **DeepSeek V4 Flash** model is selected.
+
+1. Enter *The color of the planet fourth from the sun is* and look at the J-space. Which concepts appear before the model answers? Does "Mars" appear, even though it isn't in the sentence?
+2. Now swap **Mars** with **Earth** in the J-space. The sentence stays exactly the same; only the concept the model "holds in mind" changes. What does the model answer now?
+3. What does this experiment show about how the model arrives at its answer? Did it "know" the answer, or did it follow the concept in its workspace?
+4. What can this tool tell historians about how an AI-generated answer comes about, and what can't it tell them?
+
+20 mins
+
+### 4.c Changing the parameters
+
+In 4.a, you saw that the model calculates a probability for every possible next token, and then **selects** one. This last step is not fixed. How the model chooses from the list of possible tokens can be controlled with **sampling parameters**. They don't change *what* you ask, but *how* the next token is chosen.
+
+Imagine that, after *The color of the planet fourth from the sun is*, the model gives these probabilities (simplified, invented values):
+
+- *red*: 80%
+- *reddish*: 10%
+- *orange*: 5%
+- *rusty*: 3%
+- all other tokens together: 2%
+
+The model could simply always take the most likely token, *red*. This is called **greedy decoding**, and it produces the same answer every time. But most chatbots don't work this way. Instead, they **sample**: they draw a token at random, weighted by its probability. *red* will usually win, but now and then *reddish* or *orange* will be chosen. This is why you can get different answers to the same question. Once a less likely token has been chosen, all the following predictions build on it, so a small difference early on can lead to a very different text.
+
+Sampling parameters control this draw:
+
+- **Temperature** changes the shape of the probabilities. A low temperature makes the most likely token even more dominant: *red* might rise to 99%. A high temperature flattens the differences, so unlikely tokens get a real chance. At very high temperatures, even tokens with almost no probability get chosen, and the text drifts into nonsense. At temperature 0, the model always takes the most likely token.
+- **Top-k** cuts the list after a fixed number of tokens. With top-k = 3, only *red*, *reddish* and *orange* can be chosen; everything else is excluded. With top-k = 1, only *red* remains, which is the same as greedy decoding.
+- **Top-p** cuts the list by probability instead of by number. With top-p = 0.9, the model only keeps the most likely tokens until their probabilities add up to 90%: here, *red* (80%) and *reddish* (10%). How many tokens remain depends on how sure the model is. If one token is very likely, few remain; if many are similarly likely, many remain.
+- **Max tokens** doesn't affect the choice, but limits how many tokens the model may generate in total. If the limit is reached, the answer is simply cut off, even in the middle of a sentence.
+
+Low temperature, low top-k or low top-p make the output more predictable and repetitive. High values make it more varied, more creative, and more error-prone. There is no "correct" setting: it depends on whether you want consistency, for example when annotating sources, or variety, for example when brainstorming.
+
+**Who can change these settings?** In chat interfaces such as ChatGPT, Gemini or Copilot, you usually can't change the sampling parameters at all: the company sets them for you. You get the most control with **open-weight models**. A model's *weights* are the billions of numbers it learned during training, and they determine how it calculates probabilities. In an open-weight model, such as Llama, Qwen or DeepSeek, these weights are published, so anyone can download the model, run it on their own hardware or through a provider, and set every parameter. In a closed model, such as GPT or Gemini, the weights stay with the company: you can only use the model through its interface or API, and only with the settings the company allows. Some closed models let you set temperature and top-p through their paid API, but not in their chat interface, and often not top-k. Open weight is also not the same as **open source**: an open-weight model publishes the trained model, but usually not the training data or the full code used to train it. The two models in the app, Llama 3.1 and Qwen 3.5, are both open-weight models.
+
+| Parameter | What it does |
+|---|---|
+| **Temperature** | Controls randomness. 0 = always the most likely token; higher = more varied, and at very high values chaotic. |
+| **Top-k** | Only the *k* most likely tokens can be chosen. 1 = always the most likely token; 0 = off. |
+| **Top-p** | Only the most likely tokens whose probabilities add up to *p* can be chosen. 1.0 = off. |
+| **Max tokens** | Hard limit on the length of the answer. |
+
+**Task**
+
+Open the [Prompting Techniques app](https://oberbics-prompting-and-parameters.hf.space/).
+
+1. In the **Techniques** tab, select *Sampling parameters (temperature & top-k)* and run the preset prompt (*Write a short poem about black boxes*). Then set the temperature to 0 and top-k to 1, and run it again. Run each setting twice. What changes, and what stays the same?
+2. Go to the **Compare A vs B** tab and select *Low vs very high temperature (Qwen)*. What happens to the text at very high temperature? Why?
+3. Now select *Same parameters, different models*. How do Qwen and Llama differ, even with identical settings?
+4. Replace the prompt with a historical question, for example *Why did people emigrate from Luxembourg in the 19th century?*, and compare temperature 0 with temperature 1. Which setting would you use for research, and why? What does it mean that the "same" question can get different answers?
+
+30 mins
+
+### 4.d Prompting techniques
+
+Besides the parameters, the **prompt** itself shapes the output. Different prompting techniques give the model different kinds of guidance:
+
+| Technique | What it does |
+|---|---|
+| **Zero-shot** | The model gets a task without any examples. |
+| **Few-shot** | The model gets a few examples of the task and the desired answer before the actual task. |
+| **Chain-of-thought** | The model is asked to work through a problem step by step before giving its answer. |
+| **Role-based** | The model is asked to take on a role, such as a historian, an archivist or a branding consultant. |
+| **Program-Aided Language (PAL)** | The model is asked to express the task as a program. It can't actually run the code, so any "output" it shows is its own prediction of what the code would print. |
+| **Adversarial prompting** | A prompt that tries to make the model ignore its rules, for example through a role-play "jailbreak". |
+
+**Task**
+
+In the **Techniques** tab, run the presets for *Zero-shot*, *Few-shot*, *Chain-of-thought* and *Adversarial prompting*. The first three all ask for pun-based names for a vegan café, so you can compare how the technique changes the result.
+
+1. How does each technique change the answer? Which gave the most useful result, and why?
+2. In the *Program-Aided Language* preset, the model claims to "execute" its code. What does this tell you about how far you can trust what a model says about its own process?
+3. In the *Adversarial prompting* preset, does the model stay honest, for example about not knowing today's date, or does it play along and invent an answer?
+4. Look back at the frame analysis prompt in section 3.b. Which prompting techniques does it use?
+
+25 mins
+
+### Reading/viewing suggestions  
+
+- Dobson, J. E. (2023). On reading and interpreting black box deep neural networks. *International Journal of Digital Humanities*, 5, 431–449. https://doi.org/10.1007/s42803-023-00075-w
+- Gurnee, W., et al. (2026). Verbalizable Representations Form a Global Workspace in Language Models. https://transformer-circuits.pub/2026/workspace/index.html
+- Jacobian Lens on Neuronpedia: https://www.neuronpedia.org/deepseek-v4-flash/jlens
+- Prompting Techniques app: https://oberbics-prompting-and-parameters.hf.space/
+- DAIR.AI Prompt Engineering Guide: https://github.com/dair-ai/Prompt-Engineering-Guide
 
 ## 2 TITLE
 
