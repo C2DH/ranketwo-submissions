@@ -294,9 +294,9 @@ They mostly use two approaches:
 
 Recommender systems have consequences. On social media, they can create **echo chambers**, in which users mostly see content that confirms their views. This can lead to polarisation and encourage the spread of false information.
 
-![Network graph of retweets showing two separate clusters, red and blue, with few connections between them](IMAGE-PATH/echo-chambers.png)
+![A network graph of retweets on the hashtag #beefban: two dense clusters of dots, one red and one blue, with almost no lines connecting them](../../assets/images/ai-literacy/echo-chambers.png)
 
-*Echo chambers on social media. Source: https://dl.acm.org/doi/10.1145/3159652.3160597*
+*Echo chambers on Twitter: each dot is a user, and each line shows who retweets whom on the controversial topic #beefban. Red and blue dots stand for users with opposing views. The two groups are almost entirely disconnected: users mostly see and share content that confirms what they already believe. Source: Garimella, K., De Francisci Morales, G., Gionis, A., & Mathioudakis, M. Balancing Opposing Views to Reduce Controversy. In Proceedings of the ACM International Conference on Web Search and Data Mining (WSDM). https://dl.acm.org/doi/10.1145/3159652.3160597. Reprinted in Kumar, S., & Shah, N. (2018). False Information on Web and Social Media: A Survey. https://arxiv.org/abs/1804.08559*
 
 Recommender systems are also used in archives, libraries and museums, for example in library catalogues ("users who borrowed this book also borrowed…"), in the American Philosophical Society's PAL tool for archives and manuscript collections, or in museum collections such as the Rijksmuseum's.
 
