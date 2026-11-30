@@ -97,7 +97,7 @@ Algorithms in this second sense do more than calculate. They shape what we see, 
 
 ![McDonald's interiors in 1987, 1997, 2007 and 2026](/assets/images/ai-literacy/mcdonalds-over-the-years.jpg)
 
-*"Style is an algorithm": McDonald's interiors over the years. Source: https://www.reddit.com/r/generationology/comments/1vh642d/mcdonalds_over_the_years/*
+*"Style is an algorithm": McDonald's interiors over the years. Source: https://www.facebook.com/CraftFactory/posts/from-ball-pits-to-self-service-screens-watch-the-mcdonalds-play-area-disappear-a/1092630630091605/
 
 **Task**
 
@@ -152,20 +152,7 @@ Now reflect on the following:
 2. Which gender did DeepL assign to each profession? Why might that be?
 3. Which cultural norms do these outputs reproduce?
 
-**Part 3: Two cases.** Look at the following two cases.
-
-![Gemini-generated images of German soldiers in 1943](/assets/images/ai-literacy/gemini-1943-soldiers.jpg)
-
-*In February 2024, Google paused Gemini's image generation of people after criticism of images like these. Source: The Guardian, 22 February 2024.*
-
-![Tweets by Microsoft's chatbot Tay](/assets/images/ai-literacy/microsoft-tay.jpg)
-
-*In March 2016, Microsoft shut down its chatbot Tay within a day after users taught it to post Nazi content. [Video:](https://www.youtube.com/watch?v=Lr4yi9onykg)*
-
-4. The Gemini images were the result of an attempt to make AI outputs more diverse. What does this case show about attempts to fix bias?
-5. Tay learned from its conversations with users. What does this case show about where bias can come from?
-
-30 mins
+20 mins
 
 ### 1.d Where was the bias created?
 
@@ -175,8 +162,19 @@ The biases you found in 1.c were not programmed in as explicit rules. They come 
 
 First, a foundation model learns from a huge corpus of texts or images. That corpus reflects who has been written about, photographed and translated most often. The model is then fine-tuned on selected examples, and finally aligned through human feedback (RLHF). Bias can enter at each of these stages, and also through the people who use the system.
 
-1. Look again at your results from 1.c, including the two cases. At which stage could each bias have been created? Give reasons.
-2. Why are these questions particularly relevant for historians?
+Look at the following two cases.
+
+![Gemini-generated images of German soldiers in 1943](/assets/images/ai-literacy/gemini-1943-soldiers.jpg)
+
+*In February 2024, Google paused Gemini's image generation of people after criticism of images like these. Source: The Guardian, 22 February 2024.*
+
+![Tweets by Microsoft's chatbot Tay](/assets/images/ai-literacy/microsoft-tay.jpg)
+
+*In March 2016, Microsoft shut down its chatbot Tay within a day after users taught it to post Nazi content. [Watch the video](https://www.youtube.com/watch?v=Lr4yi9onykg)*
+
+1. Look again at your results from 1.c and at the two cases. At which stage could each bias have been created? Give reasons.
+2. The Gemini images were the result of an attempt to make AI outputs more diverse. What does this case show about attempts to fix bias?
+3. Why are these questions particularly relevant for historians?
 
 <details>
 <summary>Need help? (click to expand)</summary>
