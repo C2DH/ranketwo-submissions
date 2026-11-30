@@ -166,15 +166,16 @@ Look at the following two cases.
 
 ![Gemini-generated images of German soldiers in 1943](/assets/images/ai-literacy/gemini-1943-soldiers.jpg)
 
-*In February 2024, Google paused Gemini's image generation of people after criticism of images like these. Source: The Guardian, 22 February 2024.*
+*In February 2024, Google paused Gemini's image generation of people after criticism of images like these. To counter the well-known gender and race biases of image generators, which mostly showed white men in positions of power, Google had built in corrections to make the people in its images more diverse. Applied without historical context, these corrections produced ethnically diverse German soldiers of 1943. Source: The Guardian, 22 February 2024.*
 
 ![Tweets by Microsoft's chatbot Tay](/assets/images/ai-literacy/microsoft-tay.jpg)
 
 *In March 2016, Microsoft shut down its chatbot Tay within a day after users taught it to post Nazi content. [Watch the video](https://www.youtube.com/watch?v=Lr4yi9onykg)*
 
 1. Look again at your results from 1.c and at the two cases. At which stage could each bias have been created? Give reasons.
-2. The Gemini images were the result of an attempt to make AI outputs more diverse. What does this case show about attempts to fix bias?
+2. The Gemini images were the result of an attempt to correct existing gender and race biases in AI outputs. What does this case show about attempts to fix bias?
 3. Why are these questions particularly relevant for historians?
+
 
 <details>
 <summary>Need help? (click to expand)</summary>
@@ -189,7 +190,6 @@ The <strong>Tay case</strong> shows bias created <strong>after training, through
 </details>
 
 20 mins
-
 
 
 ## 2 Algorithmic Curation: From Search Rankings to Recommender Feeds
