@@ -733,7 +733,6 @@ Open the [Prompting Techniques app](https://oberbics-prompting-and-parameters.hf
 
 Most companies don't disclose what their models were trained on. One exception is Ai2's **Olmo 3**, whose training data, **Dolma 3**, is fully public. This makes it possible to follow, step by step, how the open web becomes training material, and what gets lost on the way.
 
-![A Dolma document record with its metadata fields](IMAGE-PATH/dolma-document-record.png)
 
 **Task**
 
@@ -766,15 +765,18 @@ Communities and institutions are developing responses to these gaps and imbalanc
 | **Responsibility** | Those working with Indigenous data have a responsibility to share how the data are used to support Indigenous Peoples' self-determination and collective benefit. |
 | **Ethics** | Indigenous Peoples' rights and wellbeing should be the primary concern at all stages of the data life cycle. |
 
-![Be FAIR and CARE](IMAGE-PATH/fair-and-care.png)
-
 **Task**
 
-1. Imagine a Luxembourgish archive wants to make its collection of emigrant letters available for training AI models. Apply the four CARE principles: whose interests are affected, who should decide, and what would the archive need to do?
-2. Read Madore et al. (2026). Which responses do the authors propose for African studies? Which of them could be applied to other underrepresented histories?
-3. Are community-built datasets and governance principles enough to change whose past gets encoded? What else would be needed?
+**Part 1:** Explore the [Mozilla Data Collective](https://datacollective.mozillafoundation.org/).
 
-25 mins
+1. What kind of datasets can you find?
+2. How does this differ from the way the training data of large models, such as Dolma in 5.b, was collected?
+
+**Part 2:** Explore the page of the [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/careprinciples).
+
+1. Many archives and museums hold records about Indigenous Peoples that were created by colonial administrations, missionaries or anthropologists. What would the CARE principles require before such records are digitised or used to train AI?
+
+20 mins
 
 ### Reading/viewing suggestions  
 
