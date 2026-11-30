@@ -589,10 +589,11 @@ This kind of analysis is only possible with **open-weight models** such as DeepS
 
 Open the [Jacobian Lens on Neuronpedia](https://www.neuronpedia.org/deepseek-v4-flash/jlens) and make sure the **DeepSeek V4 Flash** model is selected.
 
-1. Enter *The color of the planet fourth from the sun is* and look at the J-space. Which concepts appear before the model answers? Does "Mars" appear, even though it isn't in the sentence?
-2. Now swap **Mars** with **Earth** in the J-space. The sentence stays exactly the same; only the concept the model "holds in mind" changes. What does the model answer now?
-3. What does this experiment show about how the model arrives at its answer? Did it "know" the answer, or did it follow the concept in its workspace?
-4. What can this tool tell historians about how an AI-generated answer comes about, and what can't it tell them?
+1. Enter *The color of the planet fourth from the sun is* and send it. Read the model's answer.
+2. In the answer, click on the word **Mars**. On the right, the J-Lens list now shows the concepts the model holds in mind in its workspace (J-space) at that token. Find **Mars** in the list. How high is its count, and which other concepts appear with it?
+3. Next to **Mars** in the list, click **Swap** and enter **Earth**. The sentence stays exactly the same; only the concept the model "holds in mind" changes. Let the model generate its answer again. What does it answer now?
+4. What does this experiment show about how the model arrives at its answer? Did it "know" the answer, or did it follow the concept in its workspace?
+5. What can this tool tell historians about how an AI-generated answer comes about, and what can't it tell them?
 
 20 mins
 
