@@ -225,7 +225,9 @@ Ranking is based on several signals, weighted differently for each query. Freshn
 
 Today, search also relies on AI. Language models interpret the meaning of a query, so that a search for "change laptop brightness" also finds pages that say "adjust". To do this, words and documents are turned into **embeddings**: long lists of numbers that place texts with similar meanings close together in a mathematical space. This is where the line between a classic algorithm and AI begins to blur.
 
-![Embeddings: words such as "cat", "dog", "apple" and "banana" placed in a 3D space, with similar words close together](IMAGE-PATH/embeddings.png)
+![An embedding space showing clusters of words for animals, fruit and brands](../../assets/images/ai-literacy/embeddings.png)
+
+*An embedding space: words with similar meanings, such as animals, fruit and brands, end up close to each other. Source: [Embeddings and Vector Search – AI Agent Roadmap](https://aceronx.github.io/ai-agent-roadmap/stages/02-llm-fundamentals/embeddings-vector-search/)*
 
 **Task**
 
