@@ -231,7 +231,22 @@ Today, search also relies on AI. Language models interpret the meaning of a quer
 
 **Task**
 
-Open the [Search Methods Explorer](https://oberbics-private-search-engine.hf.space). It lets you search historical German and English newspapers using three different ranking methods: **keyword**, **semantic** and **hybrid**.
+Open the [Search Methods Explorer](https://oberbics-private-search-engine.hf.space/). It searches a sample of real historical newspapers and shows how three different ranking methods, **keyword**, **semantic** and **hybrid**, sort the same documents differently. The newspapers are public-domain OCR text:
+
+* **German:** whole newspaper pages from the Deutsche Digitale Bibliothek's newspaper portal
+* **English:** articles from the British Library's Heritage Made Digital newspapers, 1800–1896
+
+Because this is OCR text from scanned newspapers, expect scanning errors and archaic spelling.
+
+**Step 1: Load the corpus.** Open *Load the newspaper sample*, keep both collections ticked and the default settings, and click **Load newspaper sample**. The app now downloads the newspapers, builds a keyword index and computes embeddings for every document. **This takes a few minutes**, especially the first time; you can follow the progress below the button. Wait until loading has finished before you search.
+
+**Step 2: Search.** Type a query in English or German. Use "double quotes" if you want an exact phrase. The app shows the results of the three methods side by side:
+
+* **Keyword search** only "sees" the literal words you typed, in the language you typed them. It misses historical spelling variants, archaic phrasing and documents in the other language.
+* **Semantic search** compares meaning using a multilingual AI model that turns every document into an **embedding** (see the image above). It can find related content across languages and across older ways of writing.
+* **Hybrid ranking** combines keyword relevance, semantic relevance, **text quality** (how cleanly a page was read by OCR) and a **language preference**. You can change how much each signal counts under *Ranking signal weights*.
+
+**Step 3: Compare.**
 
 1. Enter the same historical query with each of the three methods. How do the top five results differ?
 2. Which method finds articles that don't contain your exact search words? Why?
