@@ -581,7 +581,9 @@ The J-lens doesn't open the black box completely. It only shows the part of the 
 
 This kind of analysis is only possible with **open-weight models** such as DeepSeek, Qwen or Gemma, whose internal values researchers can access. The internals of closed models such as GPT or Gemini can only be examined by the companies that make them.
 
-![The Jacobian Lens with the example "The color of the planet fourth from the sun is…"](../../assets/images/ai-literacy/jacobian-lens-example.png)
+![The Jacobian Lens showing the model's answer to "The color of the planet fourth from the sun is…", with the token "distinctive" selected and the concepts in the model's workspace listed on the right](../../assets/images/ai-literacy/jacobian-lens-example.png)
+
+*The Jacobian Lens on Neuronpedia (DeepSeek V4 Flash). **Left:** the prompt "The color of the planet fourth from the sun is…" and the model's answer: "The fourth planet from the Sun is Mars, and its color is often described as red or rusty red. This distinctive color comes from iron oxide (rust) on its surface." **Right:** for the selected token, *distinctive* (outlined in red), the lens lists the concepts the model "holds in mind" in its workspace (J-space) at that moment, even though it doesn't write them: *colors, coloring, coloration, color, reddish, hue*. **Count** shows in how many of the model's layers (here layers 12–42) a concept appears, and the small bars show in which layers. While writing "distinctive", the model is already preparing the next word, "color", and keeps "reddish" in mind. Some concepts appear in Chinese, such as 的颜色 ("the color"): the model's internal workspace is not tied to the language of the conversation.*
 
 **Task**
 
