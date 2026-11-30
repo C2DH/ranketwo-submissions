@@ -581,7 +581,7 @@ The J-lens doesn't open the black box completely. It only shows the part of the 
 
 This kind of analysis is only possible with **open-weight models** such as DeepSeek, Qwen or Gemma, whose internal values researchers can access. The internals of closed models such as GPT or Gemini can only be examined by the companies that make them.
 
-![The Jacobian Lens with the example "The color of the planet fourth from the sun is…"](IMAGE-PATH/jacobian-lens-example.png)
+![The Jacobian Lens with the example "The color of the planet fourth from the sun is…"](../../assets/images/ai-literacy/jacobian-lens-example.png)
 
 **Task**
 
