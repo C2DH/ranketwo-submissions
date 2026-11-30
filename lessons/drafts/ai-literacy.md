@@ -381,7 +381,7 @@ Read the following article from the *Diekircher Wochenblatt* of 1846 (English tr
 | **Humanitarian** | a response to hardship |
 | **Opportunity** | a chance or a gain |
 
-![Worked example: the article annotated with the frames Threat, Burden and Rules](IMAGE-PATH/frame-analysis-worked-example.png)
+![Worked example: the article annotated with the frames Threat, Burden and Rules](../../assets/images/ai-literacy/frame-analysis-worked-example.png)
 
 **Task**
 
