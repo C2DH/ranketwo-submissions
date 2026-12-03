@@ -47,43 +47,45 @@ og:
 
 ## Introduction
 
-This lesson offers an introduction to the critical analysis of metro maps both as historical sources and as data visualisations, using the case study of Kyev’s metro. What you learn in this lesson can be applied to other types of data visualisations, as well as to metro maps of other cities and historical periods.
+This lesson offers an introduction to the critical analysis of metro maps as both historical sources and data visualisations, using various case studies including the Kyiv Metro. What you learn in this lesson can be applied to other types of data visualisation, as well as to maps of metro systems in other cities and other historical periods.
 
-Data visualisation is the process of representing data visually to support understanding, exploration, and communication. It is important to understand that there are many ways to visualise data where complexity is central to both the representation and the exploration of the data. However, in this lesson we are going to focus on data visualisation with the aim of extracting information as quickly as possible; in the case of the metro, this involves exploring a network graph.
+Data visualisation is the process of representing data visually to facilitate understanding, exploration and communication. There are many data visualisation methods in which complexity is central to both the representation and exploration of the data. However, in this lesson we are going to focus on how data visualisation can help us extract information as quickly as possible, looking in particular at the network graphs used to represent metro systems.
 
-The critical analysis of a data visualisation shares most of the key questions frequently asked about digitised and born digital sources. However, further consideration is required to assess for example the level of abstraction, the impact on cognition and, as we will see in our case study, certain additional questions specific to metro maps (e.g., perceived geography).
+Performing critical analysis on a data visualisation involves asking most of the key questions generally applied to digitised and born-digital sources. However, further consideration is required to assess aspects such as the level of abstraction, the impact on cognition and, as we will see in our case study, certain additional questions specific to metro maps (e.g. perceived geography).
+
 
 In this lesson, you will learn that:
-1. **Metro maps as data visualisations** are the result of a transformation pipeline from real world phenonema such as geography or distances, captured as data into nodes and edges, and finally represented as a network graph visualisation.
+1. **Metro maps as data visualisations** are the result of a transformation pipeline from real world phenomena such as geography or distances, captured as data into nodes and edges, and finally represented as a network graph visualisation.
 2. **Data does not speak for itself and neither does its visualisation**. There are economic, cultural, political, social and historical narratives that metro maps can tell.
-3. **Contextualisation is a fundamental practice in data analysis and visualisation**, as well as in the interpretation of historical sources. For that purpose, we will explore how to combine and compare metro maps for a deeper analysis.
+3. **Contextualisation is a fundamental practice in data analysis and visualisation**, as well as in the interpretation of historical sources. To this end, we will explore how to compare different metro maps for a deeper analysis.
 
 Each section includes practical exercises designed to develop your critical thinking, as well as additional resources where you can explore the content further if required.
 
-## 1 From real world phenomena to data visualization
+## 1 From real-world phenomena to data visualisation
 
 [!NOTE]
 *Learning objectives:*
-By completing this section, you will be able to:
-- Understand the different levels of abstraction from data collection to representation and how these apply to metro maps
+After completing this section, you will be able to:
+- Understand the different levels of abstraction from data collection to representation and how these apply to metro maps.
 
-Does data objectively capture the phenomena taking place in the real world? Drucker says that “by recognizing the always interpreted character of data we have shifted from data to capta, acknowledging the constructed-ness of the categories according to the uses and expectations for which they are put in service” (Drucker, 2011). Loukissas explains that “in thinking about when something becomes data, we must lend weight to the material processes involved; measuring, recording, and otherwise capturing the world are processess with physical constraints. (...) Aspects of the original subject are inevitably lost in translation” (Loukissas, 2019).
+Does data objectively capture phenomena as they exist in the real world? Drucker says that “by recognizing the always interpreted character of data we have shifted from data to capta, acknowledging the constructed-ness of the categories according to the uses and expectations for which they are put in service” (Drucker, 2011). Loukissas explains that “in thinking about when something becomes data, we must lend weight to the material processes involved; measuring, recording, and otherwise capturing the world are processes with physical constraints. (...) Aspects of the original subject are inevitably lost in translation” (Loukissas, 2019).
 
-In other words, it is important to pay attention to how data constructs a representation of the reality, shaped by the choices, interpretations, purposes and material limitations involved in its collection, inevitably leaving out certain aspects of the original phenomenon.
+In other words, it is important to pay attention to how data constructs a representation of reality, shaped by the choices, interpretations, purposes and material limitations involved in its collection and inevitably leaving out certain aspects of the original phenomenon.
 
-A data visualisation is a representation of information that involves transforming real-world phenomena into a simplified visual form through a process of abstraction. This process usually includes four steps: 
-1. A real-world event, system, or situation is observed. 
-2. Data collection: information about the phenomenon is gathered through observation, measurement, surveys, records, or technology. 
-3. Representation: the data is converted into a visual form
+A data visualisation is a representation of information that involves transforming real-world phenomena into a simplified visual form through a process of abstraction. This process usually includes four steps:
+
+1. A real-world event, system or situation is observed. 
+2. Data collection: information about the phenomenon is gathered through observation, measurement, surveys, records or technology. 
+3. Representation: the data is converted into a visual form.
 4. The representation is perceived by the human perceptual and cognitive system.
 
-There is a “widespread belief that large data sets offer a higher form of intelligence and knowledge that can generate insights that were previously impossible, with the aura of truth, objectivity, and accuracy” (Boyd *et al.*, 2012). As D'Ignazio (2019) further observes, “data visualization is often the visual enactment of this “aura of truth”, arguing that “learning to be a critical reader and designer entails learning productive ways to challenge that aura”. This is therefore the focus of this first section.
+There is a “widespread belief that large data sets offer a higher form of intelligence and knowledge that can generate insights that were previously impossible, with the aura of truth, objectivity, and accuracy” (Boyd et al., 2012). As D’Ignazio (2019) further observes, “data visualization is often the visual enactment of this “aura of truth””, and “learning to be a critical reader and designer entails learning productive ways to challenge that aura”. This is therefore the focus of this first section.
 
 ### 1.a From phenomena to data
 
-What exactly does this mean? Look at the metro maps provided in figures 1 and 2. Then answer to the following questions: 
+What exactly does this mean? Look at the metro maps provided in figures 1 and 2, then answer the following questions:
 
-1. What sort of real-world events lie behind the data needed to create this map? Could you name at least five? 
+1. What sort of real-world events lie behind the data needed to create this map? Can you name at least five? 
 2. How are they collected as data? What sort of decisions do you think might have been made between observing these phenomena and recording them as data? Make a list of five key questions.
 
 ![Map showing the lines of the Interborough Rapid Transit Co.](/assets/images/historical-metromaps-as-dataviz/interborough-rapid-transit.jpg "Map showing the lines of the Interborough Rapid Transit Co.")
@@ -93,87 +95,85 @@ Figure 1. Map showing the lines of the Interborough Rapid Transit Company. New Y
 ![S-Bahn Berlin. Netzplan 1967](/assets/images/historical-metromaps-as-dataviz/1967-s-bahn-berlin-b.jpg "Berlin S-Bahn. Network Map, 1967")
 
 
-Figure 2. Berlin S-Bahn. Network Map, 1967 (Netzplan der S-Bahn Berlin - 1967). Source: *S-Bahn-Galerie.de.* [URL](https://www.s-bahn-galerie.de/S_Bahn_Berlin/xPlan_Bln/Plan_S_B_1961-1980/1967_S-Bahn-Berlin.htm). (*Add information on rights of use*) 
+Figure 2. Berlin S-Bahn. Network Map, 1967 (Netzplan der S-Bahn Berlin – 1967). S-Bahn-Galerie.de.* [URL](https://www.s-bahn-galerie.de/S_Bahn_Berlin/xPlan_Bln/Plan_S_B_1961-1980/1967_S-Bahn-Berlin.htm). (*Add information on rights of use*) 
 
 <details>
-  <summary>Do you need help?</summary>
+  <summary>Need help?</summary>
 
-Some examples would include geographic phenomena such as distances between stations, elevation changes, administrative boundaries, rivers and waterways; mobility phenomena such as passenger movements, peak-hour demand, origin-destination flows, accessibility needs; socio-economic phenomena such as population density, employment density, urban growth, tourist activity; environmental phenomena such as noise levels or weather changes, among many others. These provide the basis for planning and designing metro lines, informing the decisions that shape the physical network and, ultimately, its representation in metro maps.
+Some examples include geographical phenomena such as distances between stations, elevation changes, administrative boundaries, rivers and waterways; mobility phenomena such as passenger movements, peak-hour demand, origin-destination flows and accessibility needs; socio-economic phenomena such as population density, employment density, urban growth and tourist activity; environmental phenomena such as noise levels or weather changes, among many others. These provide the basis for planning and designing metro lines, informing the decisions that shape the physical network and, ultimately, its representation in metro maps.
 
 </details>
 
-Different phenomena are captured into data using different methods. For example, distances, elevation changes or noise levels would be measured, accessibility needs could be collected using a survey, and touristic activity could be recorded through observation (among other options).
+Different phenomena can be captured as data using different methods. For example, distances, elevation changes or noise levels can be measured, accessibility needs can be collected via a survey, and tourist activity can be recorded through observation (among other options).
 
-The sort of decisions made during the data collection process are reflected in the decisions about what gets measured, why it gets measured and how it gets measured. For example who is the metro system and the metro map designed for (i.e., who is the target population: workers, tourists,...)? Why a data collection method is selected and what are the limitations (i.e.,how was the sample selected)? What tools, instruments, or technologies were used to collect the data? When was the data collected? Who was responsible for the data collection?. These are just some examples of decisions that would alter the result significantly. Would it be the same to collect data for a metro system aimed at commuters travelling from the suburbs to the office districts as it would be to cater for the large numbers of tourists visiting the historic districts? It is important to understand that a critical view of the data collection process is important to challenge any “aura of truth”. Additionally, as historians, the answers to all these questions bring relevant historical information as we will see in the next sections.
+Decisions made during the data collection process influence what gets measured, why it gets measured and how it gets measured. For example, who is the metro system and the metro map designed for (i.e. who is the target population: commuters, tourists?)? Why was that specific data collection method selected and what are the limitations (i.e. how was the sample selected)? What tools, instruments or technologies were used to collect the data? When was the data collected? Who was responsible for the data collection? These are just some examples of decisions that may have a significant impact on the result. When collecting data, would the approach be the same for a metro system aimed at commuters travelling from the suburbs to inner-city office districts as it would when catering for the large numbers of tourists visiting a city’s historical districts? Maintaining a critical view of the data collection process is important to challenge any “aura of truth”. Additionally, as historians, the answers to all these questions can reveal relevant historical information, as we will see in the next sections.
 
-Real-world phenomena are rarely isolated; they exist within complex systems of relationships and interdependencies. These relationships can be understood through the concept of a network, composed of interconnected entities (nodes) and the connections between them (links).
+Real-world phenomena are rarely isolated; they exist within complex systems of relationships and interdependencies. These relationships can be understood through the concept of a network composed of interconnected entities (nodes) and the connections between them (links).
 
 In figures 1 and 2, what do the nodes and the connections between them represent respectively?
 
 <details>
-  <summary>Need help? Click to expand</summary>
+  <summary>Do you need help? Click to expand</summary>
 The nodes are the stations and the links are the urban transportation lines.
 </details>
 
 
-### 1.b From data to representation - preattentive processing
+### 1.b From data to representation – preattentive processing
 
-Once the data has been collected, the next part of the transformation comes into place, its visualisation. In order to critically approach a representation, we first need to understand how attention is captured and how we organise and interpret what we see. For that purpose, we are introducing in this and the following section two relevant concepts in data visualisation: preattentive attributes and Gestalt principles.
+Once the data has been collected, the next part of the transformation process comes into play, namely visualisation. If we want to examine a representation with a critical eye, we first need to understand how attention is captured and how we organise and interpret what we see. To this end, in the current and following section we will be introducing two relevant concepts in data visualisation: preattentive attributes and Gestalt principles.
 
-Look at the two images below, how many fives can you count on the first image? What about the second? Can you see the difference? This is an example of how we can leverage color as a preattentive attribute in data visualisation.
+Look at the two images below. How many fives can you count on the first image? What about the second? Can you see the difference? This is an example of how we can leverage colour as a preattentive attribute in data visualisation.
 
 ![Colour as a preattentive attribute](/assets/images/historical-metromaps-as-dataviz/colour-preattentive.jpg "Colour as a preattentive attribute")
 
-Figure 3. Colour as a preattentive attribute. Image generated with use of generative artificial intelligence (Copilot). 
+Figure 3. Colour as a preattentive attribute. Image generated with the use of generative artificial intelligence (Copilot). 
 
-Preattentive attributes are visual features that the human brain notices almost instantly. There are other preattentive attributes we can use apart from color. Read this short article on pre-attentive attributes: 
+Preattentive attributes are visual features that the human brain notices almost instantly. There are other preattentive attributes we can use apart from colour. Read this short article on preattentive attributes:
 
 Wink, Isaac. *Research Guides: Data Applications Services: Tips for Creating Effective Data Visualizations*. [URL](https://libguides.uky.edu/data_applications/data_viz_tips).
 
-Why is this important? In data visualisation, certain things are shown “at a glance”. For example in the case of metro maps, if you want people to instantly identify a certain information, it should be differenciated from all other information in a preattentive way.
+Why is this important? In data visualisation, certain things are shown “at a glance”. In the case of metro maps, for example, if you want people to instantly identify a certain piece of information, it needs to be differentiated from all the other information using a preattentive attribute.
 
-Now, use what you read on preattentive attributes to do the following exercise. 
+Now apply what you have learned about preattentive attributes to the following exercise.
 
-Look at the [New York Subway map](https://www.mta.info/map/5256) or the maps on figures 1 and 2. 
+Look at the [New York Subway map](https://www.mta.info/map/5256) or the maps in figures 1 and 2. 
 
-* What do you notice instantly (i.e., pre-attentively: color hue, intensity, orientation, shapes)?
+* What do you notice instantly (i.e. preattentively: colour, intensity, orientation, shapes)?
 * Which visual elements are highlighted?
-* Which ones are downplayed?
+* Which are downplayed?
 * How do preattentive attributes affect the perception of centrality?
 * What do you observe about the shape of the lines?
-* Can you find other metro maps where it is not like that?<!-- Masha: This is a potential place to introduce the history of metro maps -->
+* ● Can you find other metro maps which are presented differently?
 * Which stations stand out?
 * Which lines dominate visually?
   
 
 <details>
-  <summary>Do you need help?</summary>
-  <!-- Masha: Do a visual analysis of a metro map of your collection. I add some ideas below, or we can just leave it as it is more general. -->
+  <summary>Need help?</summary>
 
 Examples in metro maps typically include:
-- Color: Different lines use distinct colors so passengers can immediately distinguish routes.
+- Colour: Different lines use distinct colours so that passengers can immediately distinguish between them.
 - Shape: Symbols such as circles identify stations or transfer points.
 - Size: Larger symbols or text may highlight major stations or hubs.
-- Position: The placement of stations and lines helps users recognize connections and direction.
-- Orientation: Straight horizontal, vertical, or diagonal lines make routes easier to follow visually.
+- Position: The placement of stations and lines helps users recognize connections and directions.
+- Orientation: Straight horizontal, vertical or diagonal lines make routes easier to follow visually.
 </details>
 
 
-Do you think that all the preattentive attributes are equally strong?
+Do you think that all preattentive attributes are equally strong?
 <details>
-  <summary>Do you need help?</summary>
+  <summary>Need help?</summary>
 
-There are degrees of popout, but in general, the strongest effects are based on color, orientation, size and contrast.
+There are degrees of popout, but in general, the strongest effects are based on colour, orientation, size and contrast.
 </details>
-<!-- Add an example image, it can be a generic one or if we find an example especifically for metro maps -->
 
-### 1.c From data to representation - Gestalt laws
+### 1.c From data to representation – Gestalt principles
 
-"The visual brain is a powerful pattern-finding engine. There is no other way of presenting information so that structures, groups, and trends can be discovered." (Ware 2019). 
+“The visual brain is a powerful pattern-finding engine. There is no other way of presenting information so that structures, groups, and trends can be discovered.” (Ware 2019).
 
-In this subsection we will discuss: what does it take for us to see a group and what does constitute a visual connection between objects?
+In this subsection we will discuss what it takes for us to see a group and what constitutes a visual connection between objects.
 
-The Gestalt principles of pattern perception are a set of rules that describe the way we see patterns in visual displays, and these translate into a set of design principles for data visualization. 
+The Gestalt principles of pattern perception are a set of rules that describe the way we see patterns in visual displays. They can be used as the basis for a series of design principles for data visualisation.
 
 ![Gestalt principles](/assets/images/historical-metromaps-as-dataviz/gestalt-principles.jpg "Gestalt principles")
 
@@ -181,43 +181,41 @@ Figure 4. Gestalt principles. [FIO101](https://www.flickr.com/photos/rosenfeldme
 
 We focus on six of the Gestalt principles:
 
-1. Proximity: Objects that are close together as perceived as a group
-2. Similarity: Objects with similar attributes (i.e., color, shape) are perceived as a
+1. Proximity: Objects that are close together are perceived as a group
+2. Similarity: Objects with similar attributes (i.e. colour, shape) are perceived as a
 group
-3. Enclosure: Objects surrounded by a common boundary (i.e., a line, a colored
+3. Enclosure: Objects surrounded by a common boundary (i.e. a line or a coloured
 area) are perceived as a group.
 4. Closure: The mind tends to fill in missing visual information to perceive
 incomplete shapes or patterns as complete.
 5. Continuity: The eye naturally follows smooth, continuous lines and paths
 rather than abrupt changes or interruptions.
-6. Connection: Elements linked by connectors (i.e., a line) are perceived as
+6. Connection: Elements linked by connectors (i.e. a line) are perceived as
 belonging together. 
 
-Do the following exercise. 
+Complete the following exercise. 
 
-How do Gestalt principles apply to the maps of figures 1 and 2? 
+How do the Gestalt principles apply to the maps in figures 1 and 2? 
 
 Alternative metromaps for the exercise: Tokyo Subway Route [map](https://www.tokyometro.jp/lang_en/station/202303_number_en.pdf).
 
-- How does the principle of similarity apply: are all the stations represented consistently? Are similar symbols used for differet purposes? Do line colors clearly communicate membership to a specific route?
-- What about the principle of proximity: are transfer stations close enough to suggest connectivity? Does spacing help users identify routes?
-- Can you maybe observe any features that comply with the principle of Continutiy? (e.g., facility to follow a line without interruption, confusing crosses, line bends to support visual flow,...)
+* How does the principle of similarity apply: are all the stations represented consistently? Are similar symbols used for different purposes? Are colours used to indicate different lines?
+* What about the principle of proximity: are transfer stations close enough to suggest connectivity? Does spacing help users identify lines?
+* Can you observe any features that reflect or go against the principle of continuity (e.g. is it easy to follow a line without interruption, are there any confusing junctions, do the lines bend to support visual flow, etc.)?
 
-<!-- Masha, this is an alternative place to introduce the history of metro maps as they also evolved based on these principles. -->
+As you now understand, there are many decisions behind the data collection and visualisation process: what is counted, how it is organised and categorised, and finally how it is represented. Data visualisation is a means of reducing cognitive load so that the user can focus on a specific objective, as in the case of metro maps. However, as we have seen, this also implies [abstraction and omission of information](https://ranke2.uni.lu/u/digital-maps/#assignment-02-reading-maps.en), and we need to be aware of this when exploring metro maps as historical sources.
 
-As you now understand, there are many decisions behind the data collection and visualisation process, starting from what is counted, to how it's organised and categorised and finally represented. Data visualisation is leveraged to reduce cognitive load so that the user can focus on a specific objective, as in the case of metro maps. However, as we have seen, this also implies [abstraction and omission of information](https://ranke2.uni.lu/u/digital-maps/#assignment-02-reading-maps.en), that we need to be aware of when exploring metro maps as historical sources. 
-
-In the next section we will analyse the specific implications on how metro maps as data visualisations communicate certain historical and political narratives, that require a critical analysis of what is there and how it is represented, and what has been omitted and the potential reasons behind.
+In the next section we will analyse the specific implications of how metro maps as data visualisations communicate certain historical and political narratives and why this requires a critical analysis of what is there, how it is represented, what has been omitted and the potential reasons driving these decisions.
 
 ### Reading/viewing suggestions  
 
-Drucker, Johanna. “Humanities Approaches to Graphical Display.” *Digital Humanities Quarterly* 5 (1), 2011. https://doi.org/10.63744/r4ysrh7ae534.
+Drucker, Johanna. “Humanities Approaches to Graphical Display”. *Digital Humanities Quarterly* 5 (1), 2011. https://doi.org/10.63744/r4ysrh7ae534.
 
 Loukissas, Yanni Alexander. (2019). *All data are local: Thinking critically in a data-driven society*. The MIT Press
 
-Boyd, danah, and Kate Crawford. CRITICAL QUESTIONS FOR BIG DATA: Provocations for a cultural, technological, and scholarly phenomenon. *Information, Communication & Society*, 15(5), June 2012. 662–679. [DOI](https://doi.org/10.1080/1369118X.2012.678878)
+Boyd, danah, and Kate Crawford. Critical questions for big data: Provocations for a cultural, technological, and scholarly phenomenon. *Information, Communication & Society*, 15(5), June 2012. 662–679. [DOI](https://doi.org/10.1080/1369118X.2012.678878)
 
-D’Ignazio, Catherine. Data Visualization. In Renee Hobbs and Paul Mihailidis (eds), *The International Encyclopedia of Media Literacy*, 1st edn. Wiley: 2019, 1–10.  [DOI](https://doi.org/10.1002/9781118978238.ieml0095)
+D’Ignazio, Catherine. Data Visualization. In Renee Hobbs and Paul Mihailidis (eds), *The International Encyclopedia of Media Literacy*, 1st ed. Wiley: 2019, 1–10.  [DOI](https://doi.org/10.1002/9781118978238.ieml0095)
 
 Kuznetsova, Anastasiya. Gestalt Principles in Data Visualization. *Medium*, 24 November 2023, [URL](https://nastengraph.medium.com/gestalt-principles-in-data-visualization-a4e56e6074b5).
 
