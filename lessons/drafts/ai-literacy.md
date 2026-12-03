@@ -841,7 +841,6 @@ For historians, deepfakes raise specific problems:
 
 **Examples**
 
-**Examples**
 
 **1 · "The Man in the Red Bandana" (9/11)**
 
@@ -881,10 +880,6 @@ An AI-generated "history" video about German prisoners of war on a Texas ranch: 
 
 **5 · "Spy during WWII"**
 
-[![SWR report on reconstructing a WWII spy operation with AI images](/assets/images/ai-literacy/spy-ww2-swr.jpg)](https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/fred-mayer-us-spion-ki-kurzfilm-100.html)
-
-*AI-generated image. Source: SWR Aktuell, [title], [date].*
-
 The SWR used AI-generated images to reconstruct a daring operation by the US agent Fred Mayer, of which almost no photos exist: an example of AI used openly to reconstruct the past.
 
 [▶ Watch the video on SWR](https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/fred-mayer-us-spion-ki-kurzfilm-100.html)
@@ -895,8 +890,6 @@ A tool that uses deep learning to animate the faces in old family photos, making
 
 [See how it works →](https://blog.myheritage.com/2021/02/new-animate-the-faces-in-your-family-photos/)
 
-In this section, you will learn how to detect synthetic images, test your skills on real and AI-generated historical images, examine how fact-checkers expose fakes, and discuss how memorial sites and platforms should respond.
-
 ### 6.a How to detect a deepfake
 
 There is no single test that reliably detects AI-generated images. Instead, combine several steps:
@@ -905,10 +898,10 @@ There is no single test that reliably detects AI-generated images. Instead, comb
 
 1. **Inspect the face.** Zoom in on the eyes, ears, teeth and hairline. Look for asymmetric earrings, fused teeth, melted glasses, and hair that smears into the background.
 2. **Check lighting and shadows.** A real photo has one consistent light source. If the shadow of the nose falls to the left but the shadow of the neck to the right, you are probably looking at a composite.
-3. **Read the metadata.** Load the file into an [EXIF viewer](TOOL-LINK-EXIF). Real camera photos carry rich metadata; most deepfakes don't.
-4. **Run an AI detector.** An [AI image detector](TOOL-LINK-DETECTOR) gives a probability score, and sometimes shows which regions look generated.
-5. **Reverse search the image.** A [reverse image search](TOOL-LINK-REVERSE) can find the original photo, or show where and when the image first appeared.
-6. **Cross-check with a tamper heatmap.** A [tamper heatmap](TOOL-LINK-HEATMAP) uses compression analysis to highlight pasted faces or edited regions.
+3. **Read the metadata.** Load the file into an EXIF viewer such as [Jimpl](https://jimpl.com/). Real camera photos carry rich metadata; most deepfakes don't.
+4. **Run an AI detector.** An AI image detector such as the [Hive AI Detector](https://chromewebstore.google.com/detail/hive-ai-detector/cmeikcgfecnhojcbfapbmpbjgllklcbi) gives a probability score, and sometimes shows which regions look generated.
+5. **Reverse search the image.** A reverse image search such as [TinEye](https://tineye.com/) can find the original photo, or show where and when the image first appeared.
+6. **Cross-check with a tamper heatmap.** A tamper heatmap such as [FotoForensics](https://fotoforensics.com/) uses compression analysis to highlight pasted faces or edited regions.
 
 **Visual clues that still work**
 
