@@ -841,66 +841,59 @@ For historians, deepfakes raise specific problems:
 
 **Examples**
 
-<div style="display:flex; gap:1rem; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:1rem;">
+**Examples**
 
-  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
-    <a href="https://gizmodo.com/never-forget-ai-slop-is-polluting-9-11-history-on-the-internet-as-we-speak-2000810667" target="_blank">
-      <img src="IMAGE-PATH/red-bandana.jpg" alt="AI-generated image of the Man in the Red Bandana" style="width:100%;">
-    </a>
-    <p><strong>1 · "The Man in the Red Bandana" (9/11)</strong><br>
-    Welles Crowther, known as "the Man in the Red Bandana", saved several people during the attacks on the World Trade Center on 11 September 2001 and died there himself. When Donald Trump honoured him with the Presidential Medal of Freedom, the news spread on social media, and with it an AI-generated image claiming to show Crowther during the rescue. No such photograph exists.<br>
-    <a href="https://bsky.app/profile/did:plc:h7qtoo7nxqxarrsijohjhbw4/post/3muzdfmpfcw2s" target="_blank">See the post →</a> · 
-    <a href="https://gizmodo.com/never-forget-ai-slop-is-polluting-9-11-history-on-the-internet-as-we-speak-2000810667" target="_blank">Read the article →</a></p>
-  </div>
+**1 · "The Man in the Red Bandana" (9/11)**
 
-  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
-    <a href="https://www.aap.com.au/factcheck/australian-holocaust-survivors-turned-into-ai-clickbait/" target="_blank">
-      <img src="IMAGE-PATH/auschwitz-children.jpg" alt="AI-generated images of children presented as Holocaust victims" style="width:100%;">
-    </a>
-    <p><strong>2 · "Auschwitz Children"</strong><br>
-    AI-generated portraits of children presented as Holocaust victims, shared by Facebook pages. Most of the accounts were run from Pakistan, according to Meta's page transparency details.<br>
-    <a href="https://www.aap.com.au/factcheck/australian-holocaust-survivors-turned-into-ai-clickbait/" target="_blank">Read the fact check →</a></p>
-  </div>
+[![AI-generated image of the Man in the Red Bandana](/assets/images/ai-literacy/red-bandana.jpg)](https://gizmodo.com/never-forget-ai-slop-is-polluting-9-11-history-on-the-internet-as-we-speak-2000810667)
 
-  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
-    <a href="https://www.youtube.com/shorts/PtBoZhqmrfA" target="_blank">
-      <img src="IMAGE-PATH/russia-ukraine-deepfake.jpg" alt="Deepfake videos in the Russia–Ukraine war" style="width:100%;">
-    </a>
-    <p><strong>3 · Deepfakes in the Russia–Ukraine war</strong><br>
-    Since the start of the war, deepfakes have been used as propaganda: videos of Putin and Zelensky appearing to declare the war over, and fake clips claiming to show Ukrainian soldiers surrendering in the east. Investigations attribute these deepfakes to pro-Russian actors, Kremlin-aligned propaganda networks and hacking operations that altered legitimate broadcast streams.<br>
-    <a href="https://www.youtube.com/shorts/PtBoZhqmrfA" target="_blank">▶ Watch the video</a></p>
-  </div>
+*AI-generated image. Source: Matt Novak, Gizmodo, 11 September 2026.*
 
-  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
-    <a href="https://www.youtube.com/watch?v=aFSmKlHt0Sc" target="_blank">
-      <img src="IMAGE-PATH/bacon-german-pows.jpg" alt="AI-generated video thumbnail about German POWs in Texas" style="width:100%;">
-    </a>
-    <p><strong>4 · "Cooked Bacon for German POWs" (WWII)</strong><br>
-    An AI-generated "history" video about German prisoners of war on a Texas ranch: one of many emotional, invented WWII stories on YouTube.<br>
-    <a href="https://www.youtube.com/watch?v=aFSmKlHt0Sc" target="_blank">▶ Watch the video</a></p>
-  </div>
+Welles Crowther, known as "the Man in the Red Bandana", saved several people during the attacks on the World Trade Center on 11 September 2001 and died there himself. When Donald Trump honoured him with the Presidential Medal of Freedom, the news spread on social media, and with it an AI-generated image claiming to show Crowther during the rescue. No such photograph exists.
 
-  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
-    <a href="https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/fred-mayer-us-spion-ki-kurzfilm-100.html" target="_blank">
-      <img src="IMAGE-PATH/spy-ww2-swr.jpg" alt="SWR report on reconstructing a WWII spy operation with AI images" style="width:100%;">
-    </a>
-    <p><strong>5 · "Spy during WWII"</strong><br>
-    The SWR used AI-generated images to reconstruct a daring operation by the US agent Fred Mayer, of which almost no photos exist: an example of AI used openly to reconstruct the past.<br>
-    <a href="https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/fred-mayer-us-spion-ki-kurzfilm-100.html" target="_blank">▶ Watch the video</a></p>
-  </div>
+[See the post →](https://bsky.app/profile/did:plc:h7qtoo7nxqxarrsijohjhbw4/post/3muzdfmpfcw2s) · [Read the article →](https://gizmodo.com/never-forget-ai-slop-is-polluting-9-11-history-on-the-internet-as-we-speak-2000810667)
 
-  <div style="flex:0 0 85%; scroll-snap-align:start; border:1px solid #ddd; border-radius:8px; padding:1rem;">
-    <a href="https://blog.myheritage.com/2021/02/new-animate-the-faces-in-your-family-photos/" target="_blank">
-      <img src="IMAGE-PATH/myheritage-deep-nostalgia.jpg" alt="MyHeritage Deep Nostalgia" style="width:100%;">
-    </a>
-    <p><strong>6 · MyHeritage Deep Nostalgia</strong><br>
-    A tool that uses deep learning to animate the faces in old family photos, making them move, blink and smile.<br>
-    <a href="https://blog.myheritage.com/2021/02/new-animate-the-faces-in-your-family-photos/" target="_blank">See how it works →</a></p>
-  </div>
+**2 · "Auschwitz Children"**
 
-</div>
+[![AI-generated images of children presented as Holocaust victims](/assets/images/ai-literacy/auschwitz-children.jpg)](https://www.aap.com.au/factcheck/australian-holocaust-survivors-turned-into-ai-clickbait/)
 
-<p><em>Scroll sideways to see all six examples.</em></p>
+*AI-generated images. Source: William Summers, AAP FactCheck, 31 August 2026. Image: AAP/Facebook.*
+
+AI-generated portraits of children presented as Holocaust victims, shared by Facebook pages. Most of the accounts were run from Pakistan, according to Meta's page transparency details.
+
+[Read the fact check →](https://www.aap.com.au/factcheck/australian-holocaust-survivors-turned-into-ai-clickbait/)
+
+**3 · Deepfakes in the Russia–Ukraine war**
+
+<iframe width="315" height="560" src="https://www.youtube-nocookie.com/embed/PtBoZhqmrfA" title="Deepfakes in the Russia–Ukraine war" frameborder="0" allowfullscreen></iframe>
+
+Since the start of the war, deepfakes have been used as propaganda: videos of Putin and Zelensky appearing to declare the war over, and fake clips claiming to show Ukrainian soldiers surrendering in the east. Investigations attribute these deepfakes to pro-Russian actors, Kremlin-aligned propaganda networks and hacking operations that altered legitimate broadcast streams.
+
+[Open on YouTube →](https://www.youtube.com/shorts/PtBoZhqmrfA)
+
+**4 · "Cooked Bacon for German POWs" (WWII)**
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/aFSmKlHt0Sc" title="When a Texas Ranch Cooked Bacon for German POWs (WWII Enigmas)" frameborder="0" allowfullscreen></iframe>
+
+An AI-generated "history" video about German prisoners of war on a Texas ranch: one of many emotional, invented WWII stories on YouTube.
+
+[Open on YouTube →](https://www.youtube.com/watch?v=aFSmKlHt0Sc)
+
+**5 · "Spy during WWII"**
+
+[![SWR report on reconstructing a WWII spy operation with AI images](/assets/images/ai-literacy/spy-ww2-swr.jpg)](https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/fred-mayer-us-spion-ki-kurzfilm-100.html)
+
+*AI-generated image. Source: SWR Aktuell, [title], [date].*
+
+The SWR used AI-generated images to reconstruct a daring operation by the US agent Fred Mayer, of which almost no photos exist: an example of AI used openly to reconstruct the past.
+
+[▶ Watch the video on SWR](https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/fred-mayer-us-spion-ki-kurzfilm-100.html)
+
+**6 · MyHeritage Deep Nostalgia**
+
+A tool that uses deep learning to animate the faces in old family photos, making them move, blink and smile.
+
+[See how it works →](https://blog.myheritage.com/2021/02/new-animate-the-faces-in-your-family-photos/)
 
 In this section, you will learn how to detect synthetic images, test your skills on real and AI-generated historical images, examine how fact-checkers expose fakes, and discuss how memorial sites and platforms should respond.
 
