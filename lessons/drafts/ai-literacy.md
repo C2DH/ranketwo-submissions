@@ -191,6 +191,16 @@ The <strong>Tay case</strong> shows bias created <strong>after training, through
 
 20 mins
 
+### Reading/viewing suggestions
+
+- Kitchin, R. (2017). Thinking critically about and researching algorithms. *Information, Communication & Society*, 20(1), 14–29. https://doi.org/10.1080/1369118X.2016.1154087
+- Knuth, D. E. (1973). *The Art of Computer Programming, Vol. 1: Fundamental Algorithms* (2nd ed.). Addison-Wesley.
+- Cambridge Dictionary. Algorithm. https://dictionary.cambridge.org/dictionary/english/algorithm
+- Exact Instructions Challenge (sandwich video): https://www.youtube.com/watch?v=eIOfbN7Hzpo
+- Raghavan, P. (2024, 23 February). Gemini image generation got it wrong. We'll do better. Google. https://blog.google/products/gemini/gemini-image-generation-issue/
+- Microsoft's chatbot Tay (video): https://www.youtube.com/watch?v=Lr4yi9onykg
+- McDonald's over the years (Reddit): https://www.reddit.com/r/generationology/comments/1vh642d/mcdonalds_over_the_years/
+
 
 ## 2 Algorithmic Curation: From Search Rankings to Recommender Feeds
 
