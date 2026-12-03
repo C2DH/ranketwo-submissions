@@ -1042,3 +1042,76 @@ Read the [open letter](https://www.kz-gedenkstaette-dachau.de/en/current-news/of
 - KZ-Gedenkstätte Dachau et al. (2026). Open letter: Consistent Action Against AI-generated Holocaust Distortions on Social Media Platforms. https://www.kz-gedenkstaette-dachau.de/en/current-news/offener-brief-konsequentes-vorgehen-gegen-ki-generierte-holocaust-verfaelschungen-auf-social-media-plattformen/
 - Gizmodo. Never Forget: AI Slop Is Polluting 9/11 History on the Internet as We Speak. https://gizmodo.com/never-forget-ai-slop-is-polluting-9-11-history-on-the-internet-as-we-speak-2000810667
 - AAP FactCheck. Australian Holocaust survivors turned into AI clickbait. https://www.aap.com.au/factcheck/australian-holocaust-survivors-turned-into-ai-clickbait/
+
+## 9 The Potential of Generative AI for Historical Sources
+
+*Computational Literacy*
+
+*Learning objectives:*
+* Compare established and generative AI approaches to transcription and information extraction, and assess what generative AI makes possible for historical sources.
+
+Over the past lessons, we have looked closely at the biases and limitations of AI. Now it is time to explore its potential. Many historical sources have long been difficult to work with digitally. Handwriting, damaged pages and complex layouts had to be transcribed by hand, and finding out who wrote a document, to whom and where meant reading it closely. Generative AI changes this. Vision models can now read many handwritten and difficult documents, and language models can extract not only names, but the role each person or place plays in a document. This opens up sources that could hardly be searched or analysed before.
+
+In this section, you will use the app [The Potential of GenAI for Historical Sources](https://oberbics-potential-of-genai.hf.space/) to compare an established approach with a generative one in two steps that many historical projects depend on: transcribing documents and extracting information from them.
+
+### 9.a Transcription: Tesseract or vision model?
+
+Before historians can search or analyse documents with a computer, the text has to be extracted from the image: **OCR** (optical character recognition) for printed text, **HTR** (handwritten text recognition) for handwriting. The established tool Tesseract and a generative vision model work very differently.
+
+**Tesseract**
+
+1. **Clean up:** the image is turned into black and white, so the letters stand out.
+2. **Find the lines:** the black shapes on the page are grouped into lines of text.
+3. **Read the line:** a neural network scans each line from left to right and guesses which letter is at each point.
+4. **Put it together:** the guesses are combined into the most likely words.
+
+**Vision model OCR**
+
+1. **Cut into pieces:** the page image is cut into many small squares.
+2. **Understand the picture:** the model looks at all the squares together and works out the letters, words and layout.
+3. **Translate to "language":** what it sees is turned into a form the language model can read, like words.
+4. **Write it out:** the language model writes the text word by word, guessing what most likely comes next.
+
+This is why a vision model often reads more fluently but can also *make things up*. Tesseract's errors are usually visible as garbled letters; a vision model's errors can look like perfectly correct text.
+
+**Task**
+
+Open the [Potential of GenAI for Historical Sources app](https://oberbics-potential-of-genai.hf.space/) and transcribe the same document with Tesseract and with the vision model.
+
+1. Compare both transcriptions with the original image. What can the vision model read that Tesseract can't?
+2. What kinds of errors does each method make? Which could you miss if you didn't compare with the original?
+
+20 mins
+
+### 9.b Extracting information: NER or question-answer extraction?
+
+Once a text is transcribed, historians often want to know *who*, *where* and *when*. Here too, an established approach and a generative one work differently.
+
+**NER (named entity recognition)**
+
+1. **Finds all entities:** it tags every person, place and date in the text.
+2. **No roles:** it tells you that "Anna Müller", "Karl Weber", "Vienna" and "Berlin" appear, but not who wrote the letter or where it was written.
+3. **Fixed labels:** each word gets a category from a fixed list.
+4. **Result:** a complete list of names, with no sense of their function in the document.
+
+**QA entity extraction**
+
+1. **Asks a role question:** for example, *Who is the author of this letter?* or *Where was this document written?*
+2. **Reads the question and text together:** the model uses clues like the signature, the letterhead, "Vienna, 3 May 1912" or "I, the undersigned…".
+3. **Picks the right span:** out of all the persons and places mentioned, it selects the one that plays the role asked about.
+4. **Result:** the entity with its function, such as author, recipient or place of writing. It always points to a passage in the text, so the answer can be checked against the source.
+
+**Task**
+
+In the app, run NER and QA extraction on the same document.
+
+1. Which entities does NER find? Does it miss any or label them wrongly?
+2. Ask the QA extraction about the author and the place of writing. Are the answers correct? Check the passage each answer points to.
+3. Which research questions become possible with QA extraction that NER alone can't answer?
+
+20 mins
+
+### Reading/viewing suggestions
+
+- Humphries, M., et al. (2025). Unlocking the archives: Using large language models to transcribe handwritten historical documents. *Historical Methods*, 58(3), 175–193. https://doi.org/10.1080/01615440.2025.2500309
+- The Potential of GenAI for Historical Sources app: https://oberbics-potential-of-genai.hf.space/
