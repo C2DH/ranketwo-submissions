@@ -575,7 +575,11 @@ The model never checks whether "red" is true. It only knows that this word very 
 
 ### 4.b Looking inside the model
 
-Another way to read a black box is to look at what happens inside the model while it produces text. Interpretability researchers develop tools for this. One of them is the **Jacobian Lens** (J-lens), introduced by Gurnee et al. (2026). It shows, for each token, which concepts the model "holds in mind", meaning the words it could say at that point, even if it doesn't say them. The researchers call this internal space the model's *workspace*, or **J-space**.
+Another way to read a black box is to look at what happens inside the model while it produces text.
+
+It helps to start with a very small neural network. The [Digit Recognition Network](https://www.usingandunderstanding.ai/resources/digit-network) reads handwritten digits with only a few layers of neurons, and its diagram shows every connection: green for positive weights, red for negative ones, and thicker lines for stronger connections. A large language model works on the same principle, but with billions of weights instead of a few thousand, and with tokens instead of pixels. That is why it can no longer be inspected connection by connection.
+
+Interpretability researchers therefore develop other tools to look inside large models. One of them is the **Jacobian Lens** (J-lens), introduced by Gurnee et al. (2026). It shows, for each token, which concepts the model "holds in mind", meaning the words it could say at that point, even if it doesn't say them. The researchers call this internal space the model's *workspace*, or **J-space**.
 
 The J-lens doesn't open the black box completely. It only shows the part of the model's internal state that can be expressed as words, and it is itself an interpretation, a lens fitted to each model. But it lets us see what a model is "thinking of" before it writes the next word.
 
@@ -587,7 +591,12 @@ This kind of analysis is only possible with **open-weight models** such as DeepS
 
 **Task**
 
-Open the [Jacobian Lens on Neuronpedia](https://www.neuronpedia.org/deepseek-v4-flash/jlens) and make sure the **DeepSeek V4 Flash** model is selected.
+**Part 1: A small network.** Open the [Digit Recognition Network](https://www.usingandunderstanding.ai/resources/digit-network).
+
+1. In the **Classify** tab, draw a few digits and watch the prediction. Then draw something that isn't a digit, for example a letter. What does the network answer, and why?
+2. In the **Learning** tab, step through one training example. How does the network change its weights after a mistake?
+
+**Part 2: A large model.** Open the [Jacobian Lens on Neuronpedia](https://www.neuronpedia.org/deepseek-v4-flash/jlens) and make sure the **DeepSeek V4 Flash** model is selected.
 
 1. Enter *The color of the planet fourth from the sun is* and send it. Read the model's answer.
 2. In the answer, click on the word **Mars**. On the right, the J-Lens list now shows the concepts the model holds in mind in its workspace (J-space) at that token. Find **Mars** in the list. How high is its count, and which other concepts appear with it?
@@ -595,7 +604,28 @@ Open the [Jacobian Lens on Neuronpedia](https://www.neuronpedia.org/deepseek-v4-
 4. What does this experiment show about how the model arrives at its answer? Did it "know" the answer, or did it follow the concept in its workspace?
 5. What can this tool tell historians about how an AI-generated answer comes about, and what can't it tell them?
 
-20 mins
+<details>
+<summary>Need help? Solutions (click to expand)</summary>
+
+<p><strong>Part 1: A small network</strong></p>
+
+<p><strong>1.</strong> The network recognises clearly drawn digits with high confidence. It becomes unsure with untidy or unusual handwriting and often confuses digits with similar shapes, such as 4 and 9, 3 and 8, or 1 and 7. When you draw a letter, it still answers with a digit, often with high confidence. It can only choose among the ten outputs it was trained on; it has no option for "I don't know" or "this is not a digit". It doesn't recognise what a digit <em>is</em>, only which pattern of pixels is most similar to the examples it has seen.</p>
+
+<p><strong>2.</strong> The network makes a prediction (forward pass), compares it with the correct answer (error calculation), and then adjusts its weights slightly so that the correct answer becomes a little more likely next time (backpropagation). Each example changes the weights only a little. The network "learns" through thousands of such small corrections, not by understanding rules.</p>
+
+<p><strong>Part 2: A large model</strong></p>
+
+<p><strong>2.</strong> "Mars" appears in the J-space with a high count, meaning it is present across many of the model's layers, together with related concepts such as <em>planet</em>, <em>red</em> or <em>reddish</em>. The model has worked out the intermediate step, "planet fourth from the sun = Mars", internally, although "Mars" is not in the prompt.</p>
+
+<p><strong>3.</strong> After swapping Mars with Earth, the model answers with the color of Earth, for example <em>blue</em>, although the question still asks about the planet fourth from the sun.</p>
+
+<p><strong>4.</strong> The model doesn't look up a stored fact and check it against the question. It builds its answer step by step from the concepts active in its workspace. When the intermediate concept changes, the answer follows that concept, not the wording of the question. The model's "knowledge" is therefore not a fixed fact but the result of internal associations, which can be shifted.</p>
+
+<p><strong>5.</strong> The tool can show which concepts a model activates on the way to an answer, and that answers depend on internal intermediate steps that users never see. It can help explain why a model gives a wrong or unexpected answer. It cannot show which training data these associations come from, whether an answer is historically correct, or the full internal process: it only shows the part that can be expressed as words, and the lens itself is an interpretation. And it only works with open-weight models, not with the closed models most people use.</p>
+
+</details>
+
+30 mins
 
 ### 4.c Changing the parameters
 
